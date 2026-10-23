@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1400" viewBox="0 0 1200 1400" fill="none">
+  <rect width="1200" height="1400" fill="#E5EADB"/>
+  <circle cx="1030" cy="240" r="380" fill="#D2DDC9"/>
+  <path d="M0 1050C220 800 470 1150 780 930s420-80 420-80v550H0Z" fill="#C3D0BA"/>
+  <rect x="64" y="64" width="1072" height="1272" rx="8" stroke="#7D9273" stroke-opacity=".5"/>
+  <g stroke="#486344" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="530" y="545" width="140" height="110" rx="12"/>
+    <circle cx="574" cy="580" r="12"/>
+    <path d="m536 638 42-39 33 28 23-19 30 30"/>
+  </g>
+  <g fill="#304E38" text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="600" y="720" font-size="19" letter-spacing="5">HOMEPAGE PHOTOGRAPH</text>
+    <text x="600" y="769" font-size="18">A mother, a newborn, a moment of care.</text>
+    <text x="600" y="1235" font-size="16" letter-spacing="3">IMAGE PLACEHOLDER</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <rect width="1200" height="900" fill="#F0D6D5"/>
+  <circle cx="1080" cy="40" r="350" fill="#E8C8C6"/>
+  <path d="M0 740c250-220 500 200 1200-90v250H0Z" fill="#DDB8B5"/>
+  <rect x="40" y="40" width="1120" height="820" rx="8" stroke="#AE7974" stroke-opacity=".5"/>
+  <g stroke="#764E49" stroke-width="3" stroke-linejoin="round">
+    <path d="M530 340h140l-9 135H539Z"/>
+    <path d="M567 340v-18a33 33 0 0 1 66 0v18"/>
+    <path d="m580 399 20 20 20-20"/>
+  </g>
+  <g fill="#664540" text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="600" y="545" font-size="22" letter-spacing="4">CARE PACKS &amp; ESSENTIALS</text>
+    <text x="600" y="592" font-size="20">Room for your photograph.</text>
+    <text x="600" y="800" font-size="16" letter-spacing="3">IMAGE PLACEHOLDER</text>
+  </g>
+</svg>

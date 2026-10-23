@@ -106,3 +106,57 @@ for (const route of ['/', '/about', '/our-work', '/get-involved', '/stories', '/
     expect(result.violations).toEqual([]);
   });
 }
+
+test('interface icons stay inline, decorative, and consistently sized', async ({ page }) => {
+  const externalMediaRequests: string[] = [];
+  page.on('request', request => {
+    const url = new URL(request.url());
+    if (url.hostname !== '127.0.0.1' && ['font', 'image'].includes(request.resourceType())) externalMediaRequests.push(request.url());
+  });
+  for (const width of [320, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    for (const route of ['/', '/our-work', '/contact']) {
+      await page.goto(route);
+      const icons = await page.locator('svg.icon').evaluateAll(elements => elements.map(element => {
+        const style = getComputedStyle(element);
+        return { width: style.width, height: style.height, viewBox: element.getAttribute('viewBox'), hidden: element.getAttribute('aria-hidden'), fill: element.getAttribute('fill'), source: element.querySelector('use, image') !== null };
+      }));
+      expect(icons.length).toBeGreaterThan(0);
+      for (const icon of icons) {
+        expect(['20px', '24px']).toContain(icon.width);
+        expect(icon.height).toBe(icon.width);
+        expect(icon.viewBox).toBe('0 0 256 256');
+        expect(icon.hidden).toBe('true');
+        expect(icon.fill).toBe('currentColor');
+        expect(icon.source).toBe(false);
+      }
+    }
+  }
+  expect(externalMediaRequests).toEqual([]);
+});
+
+for (const width of [320, 1440]) {
+  test(`placeholder labels stay compact and top-left at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    for (const route of ['/', '/about', '/stories', '/our-work/first-steps-care-packs', '/stories/a-little-bag-a-softer-beginning']) {
+      await page.goto(route);
+      await page.evaluate(() => document.fonts.ready);
+      const labels = await page.locator('.media-frame > .media-label').evaluateAll(elements => elements.map(element => {
+        const style = getComputedStyle(element);
+        const rect = element.getBoundingClientRect();
+        const parent = element.parentElement!.getBoundingClientRect();
+        return { height: rect.height, width: rect.width, availableWidth: parent.width - 36, top: rect.top - parent.top, left: rect.left - parent.left, fontSize: style.fontSize };
+      }));
+      expect(labels.length, route).toBeGreaterThan(0);
+      for (const label of labels) {
+        expect(label.height, `${route}: label height`).toBeLessThan(45);
+        expect(label.height).toBeGreaterThan(0);
+        expect(label.width).toBeGreaterThan(0);
+        expect(label.width).toBeLessThanOrEqual(label.availableWidth);
+        expect(label.top).toBeCloseTo(18, 0);
+        expect(label.left).toBeCloseTo(18, 0);
+        expect(label.fontSize).toBe('10px');
+      }
+    }
+  });
+}

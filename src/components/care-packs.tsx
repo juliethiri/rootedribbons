@@ -1,10 +1,21 @@
 import { carePacks } from '@/lib/content';
 import { SectionHeading } from '@/components/section-heading';
+import { Icon, type IconName } from '@/components/ui/icon';
 
-function PackIllustration({ kind }: { kind: string }) {
-  return <svg viewBox="0 0 200 150" aria-hidden="true">{kind === 'delivery' ? <><rect x="57" y="29" width="88" height="98" rx="12" fill="#f9f1dc" stroke="#6c6953" strokeWidth="1.4" transform="rotate(-9 100 75)" /><path d="m63 43 71-11m-65 92 71-11" stroke="#b8ac8e" /><rect x="88" y="55" width="23" height="52" rx="2" fill="#718373" transform="rotate(-9 100 75)" /><rect x="74" y="70" width="52" height="23" rx="2" fill="#718373" transform="rotate(-9 100 75)" /><path d="m148 90 17-27 8 6-16 27zm-3 7 5 3-8 7z" fill="#d5a484" stroke="#6c6953" strokeWidth="1.2" /></> : kind === 'comfort' ? <><path d="m57 43 26-15c9 13 25 13 34 0l26 15 18 27-22 14-12-16v59H73V68L61 84 39 70Z" fill="#f4efd9" stroke="#707b63" strokeWidth="1.4" /><path d="M83 29c0 21 34 21 34 0M74 110h53M77 115h47" fill="none" stroke="#a7aa8e" strokeWidth="1.4" /><path d="M100 82s-14-9-14-16c0-8 10-8 14-2 4-6 14-6 14 2 0 7-14 16-14 16" fill="#ca8e8b" /><path d="m132 105 19-4 4 26-23 4c-10 0-10-12 0-13z" fill="#cda795" stroke="#707b63" strokeWidth="1.2" /></> : kind === 'sanitation' ? <><path d="m43 64 83-6 6 62-83 6z" fill="#f7f0df" stroke="#8c7771" strokeWidth="1.4" /><path d="m47 79 81-6m-79 44 82-6" stroke="#d5c5b0" /><rect x="67" y="79" width="43" height="23" rx="10" fill="#d9b8ac" transform="rotate(-4 88 90)" /><path d="M143 48h20v11h-20z" fill="#7e8d74" stroke="#69725d" /><rect x="135" y="59" width="36" height="62" rx="7" fill="#bdc7ac" stroke="#69725d" strokeWidth="1.4" /><rect x="140" y="76" width="26" height="24" rx="2" fill="#f4eed9" /><path d="m149 82 7 0m-3-3v7" stroke="#6e7d62" /></> : <><path d="M100 42c-20-15-45-13-64-5v81c22-9 45-9 64 5 19-14 42-14 64-5V37c-19-8-44-10-64 5Z" fill="#faf5e6" stroke="#8a8064" strokeWidth="1.4" /><path d="M100 42v81m-54-17c16-5 30-3 43 3m23 0c13-6 27-8 42-3m-42-10c13-6 27-8 42-3" fill="none" stroke="#b3aa8b" /><circle cx="68" cy="60" r="9" fill="#cfa995" /><path d="M53 93c0-32 30-30 30 0" fill="#a9b49a" /><circle cx="80" cy="79" r="6" fill="#e5c2ac" /><path d="m117 56 30 0m-30 9h30m-30 9h21" stroke="#b3aa8b" strokeWidth="2" /></>}</svg>;
-}
+export const packIcons = {
+  delivery: 'first-aid-kit',
+  comfort: 't-shirt',
+  sanitation: 'drop',
+  guidance: 'book-open',
+} as const satisfies Record<string, IconName>;
 
 export function CarePacks() {
-  return <section className="packs-section section" id="care-packs"><div className="wrap"><SectionHeading eyebrow="THE ROOTEDRIBBONS CARE PACK" title={<>The basics, <em>beautifully considered.</em></>}>Practical support for the first days.<br />Thoughtfully packed. Freely given.</SectionHeading><div className="pack-grid">{carePacks.map((pack) => <article className="pack-card" key={pack.id}><div className={`pack-illustration tone-${pack.tone}`}><PackIllustration kind={pack.id} /><span>{pack.number} / {pack.label}</span></div><div className="pack-card-copy"><h3>{pack.title}</h3><p>{pack.description}</p><details><summary>What’s inside <span aria-hidden="true">+</span></summary><ul>{pack.items.map((item) => <li key={item}>{item}</li>)}</ul></details></div></article>)}</div><p className="section-note">Our full-pack blueprint, not confirmed pilot contents. Supplies depend on availability. Clinical items and educational guidance will be reviewed with qualified local health partners.</p></div></section>;
+  return <section className="packs-section section" id="care-packs"><div className="wrap">
+    <SectionHeading eyebrow="THE ROOTEDRIBBONS CARE PACK" title={<>The basics, <em>beautifully considered.</em></>}>Practical support for the first days.<br />Thoughtfully packed. Freely given.</SectionHeading>
+    <div className="pack-grid">{carePacks.map(pack => <article className="pack-card" key={pack.id}>
+      <div className="pack-category"><span className={`category-icon tone-${pack.tone}`}><Icon name={packIcons[pack.id]} /></span><span className="eyebrow">{pack.number} / {pack.label}</span></div>
+      <div className="pack-card-copy"><h3>{pack.title}</h3><p>{pack.description}</p><details><summary>What’s inside <Icon name="plus" /></summary><ul>{pack.items.map(item => <li key={item}>{item}</li>)}</ul></details></div>
+    </article>)}</div>
+    <p className="section-note">Our full-pack blueprint, not confirmed pilot contents. Supplies depend on availability. Clinical items and educational guidance will be reviewed with qualified local health partners.</p>
+  </div></section>;
 }

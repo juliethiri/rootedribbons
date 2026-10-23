@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none">
+  <defs>
+    <linearGradient id="room" x1="0" y1="540" x2="1920" y2="540" gradientUnits="userSpaceOnUse"><stop stop-color="#26382E"/><stop offset="1" stop-color="#8D9680"/></linearGradient>
+    <linearGradient id="window" x1="1360" y1="100" x2="1740" y2="980" gradientUnits="userSpaceOnUse"><stop stop-color="#D9D8BC"/><stop offset="1" stop-color="#9DA68D"/></linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#room)"/>
+  <path d="M1180 1080V410a300 300 0 0 1 600 0v670Z" fill="url(#window)" opacity=".7"/>
+  <path d="M1480 112v968m-300-540h600" stroke="#566951" stroke-width="14" opacity=".35"/>
+  <path d="M940 1080c140-225 380-190 590-140s280 90 390-45v185Z" fill="#D0B1A3" opacity=".35"/>
+  <g stroke="#F4F1E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+    <rect x="1420" y="440" width="120" height="94" rx="8"/>
+    <circle cx="1456" cy="471" r="10"/>
+    <path d="m1427 519 34-30 28 23 19-15 25 22"/>
+  </g>
+  <g fill="#F4F1E5" text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="1480" y="585" font-size="17" letter-spacing="4">A MOMENT OF CARE</text>
+    <text x="1480" y="624" font-size="15">Your photograph or film will live here.</text>
+  </g>
+</svg>
