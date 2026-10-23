@@ -105,8 +105,8 @@ CSS-first design tokens are in `src/app/globals.css` using Tailwind v4 `@theme`.
 
 No environment variables or secrets are required. `.env.example` documents this deliberately: no CMS, contact API, analytics, or payment integration has been configured.
 
-Pushes to `main` in `git@github.com:juliethiri/rootedribbons.git` use the **existing connected Vercel deployment**. Do not create a second manual deployment or new project. The application is at the repository root. Vercel should detect Next.js; use `npm run build`, the default Next.js output, and Node 22 or 24. A previous Vite framework override or `dist` output setting must be removed if configured.
+Pushes to `main` in `git@github.com:juliethiri/rootedribbons.git` use the **existing connected Vercel deployment**. Do not create a second manual deployment or new project. The application is at the repository root. `vercel.json` explicitly selects the Next.js framework, `npm ci`, `npm run build`, and `.next` output, avoiding stale Vite/Other framework settings. Use Node 22 or 24. The Vercel project’s Root Directory should be the repository root.
 
-The canonical public URL is defined once in `src/lib/site.ts`; keep it aligned with the confirmed primary domain. Every page has its own title, description, canonical, and Open Graph metadata; `/sitemap.xml`, `/robots.txt`, and a generated social image are included.
+The confirmed production alias is `https://rootedribbons.vercel.app`, defined once in `src/lib/site.ts`. Update that value when a custom primary domain is confirmed and connected; the email domain does not by itself establish a website domain. Every page has its own title, description, canonical, and Open Graph metadata; `/sitemap.xml`, `/robots.txt`, and a generated social image are included.
 
 Confirm the deployment’s successful GitHub/Vercel status and open the resulting production URL after a push. A successful local build or Git push alone is **not** evidence that Vercel deployed successfully.

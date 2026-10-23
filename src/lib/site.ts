@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 export const site = {
   name: 'RootedRibbons',
-  url: 'https://rootedribbons.com',
+  url: 'https://rootedribbons.vercel.app',
   tagline: 'Nurturing first steps',
   description: 'A community safety net in Nigeria, preparing free emergency essentials for mothers and newborns. Rooted in community. Wrapped in care.',
 };
