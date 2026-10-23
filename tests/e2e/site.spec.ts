@@ -15,7 +15,10 @@ test('all content routes serve unique SEO, one h1, and valid mobile layouts', as
     await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /.+/);
     const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
     expect(new URL(canonical!).pathname).toBe(route);
+    expect(new URL(canonical!).origin).toBe('https://rootedribbons.com');
+    await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', 'https://rootedribbons.com/opengraph-image');
     const title = await page.title();
+    expect(title).toContain('RootedRibbons');
     expect(titles.has(title), `Duplicate page title: ${title}`).toBe(false);
     titles.add(title);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Overflow: ${route}`).toBe(true);
