@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="620" viewBox="0 0 580 620">
+<defs>
+ <linearGradient id="cotton" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#f5e7cc"/><stop offset=".5" stop-color="#eee0c3"/><stop offset="1" stop-color="#d9c6a3"/></linearGradient>
+ <linearGradient id="blanket"><stop stop-color="#bcc0a1"/><stop offset="1" stop-color="#8d9c80"/></linearGradient>
+ <linearGradient id="side"><stop stop-color="#cdbb99"/><stop offset="1" stop-color="#e6d6b5"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-20%" width="160%" height="160%"><feDropShadow dx="3" dy="18" stdDeviation="14" flood-color="#5d493c" flood-opacity=".15"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".11"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+ <pattern id="checks" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M0 0h23v23H0Z" fill="#e5c3b4"/><path d="M0 0h9v23H0ZM0 0h23v9H0Z" fill="#f4dcd0" opacity=".7"/></pattern>
+</defs>
+<ellipse cx="295" cy="555" rx="196" ry="17" fill="#795b47" opacity=".09"/>
+<g transform="rotate(-7 290 330)" filter="url(#shadow)">
+ <path d="M131 284c1-44-14-132 20-155 40-26 113-10 130 37l-17 7c-15-35-68-49-95-28-23 20-17 99-16 138Z" fill="#c9b994" stroke="#b6a77f" stroke-width="1"/>
+ <path d="M258 254c9-34 6-89 31-113 26-26 83-23 112 11 20 25 24 80 25 123l-20 2c-3-45-2-89-20-111-20-24-59-28-80-8-18 19-21 64-26 101Z" fill="#d7c7a2" stroke="#b6a77f" stroke-width="1"/>
+ <g transform="rotate(-13 170 235)"><rect x="107" y="170" width="131" height="173" rx="22" fill="url(#blanket)" stroke="#7c8b71"/><path d="M120 181v139m13-145v145m15-147v145m15-147v145m15-147v145m15-147v145m15-147v145m15-137v137" stroke="#d4d7bb" stroke-width="3" opacity=".6"/><path d="M108 292h129" stroke="#8b997c" stroke-width="5"/></g>
+ <g transform="rotate(13 354 234)"><path d="m294 158 27-15c16 17 30 17 45 0l28 15 27 42-24 17-17-18v106h-76V199l-13 18-26-17Z" fill="#f6eddb" stroke="#d8c9af" stroke-width="1.5"/><path d="M321 145c1 25 43 25 45 0" fill="none" stroke="#d7c3aa" stroke-width="3"/><path d="m330 214 5 6m18-6 5 6m-28 13 5 6m18-6 5 6" stroke="#b9a281" stroke-width="2"/></g>
+ <g transform="rotate(7 400 290)"><rect x="373" y="222" width="59" height="109" rx="11" fill="#bec6a2" stroke="#83906c"/><rect x="386" y="206" width="33" height="19" rx="3" fill="#7b8c6c"/><rect x="379" y="250" width="46" height="50" rx="3" fill="#f3e9d0"/><path d="M402 262v23m-11-11h22" stroke="#8c9d78" stroke-width="4"/></g>
+ <g transform="rotate(-5 292 278)"><rect x="210" y="233" width="153" height="89" rx="14" fill="#f4dfc8" stroke="#cbb596"/><path d="M214 246h145m-145 62h145" stroke="#dfbea2" stroke-width="2"/><rect x="254" y="253" width="67" height="39" rx="17" fill="#d6a998"/><path d="m276 265 24-1m-20 7 16-1" stroke="#f7ede0" stroke-width="2"/></g>
+ <path d="m119 296-9 200c3 38 23 58 54 62l237 1c36-3 55-28 60-67l-14-202-34-16-240 7Z" fill="url(#side)" stroke="#c3af8d" stroke-width="1.5"/>
+ <path d="m115 289 291-8 13 223c1 21-5 35-19 43l-245-7c-22-4-31-23-32-48Z" fill="url(#cotton)" stroke="#cdbb98" stroke-width="1.5"/>
+ <path d="m117 305 290-8M134 316l9 174c1 23 9 32 24 34l226 7M420 305l14 184c0 25-7 43-21 51" fill="none" stroke="#b9a780" stroke-width="1" opacity=".6"/>
+ <path d="M164 309c-2-42-22-154 6-188 27-33 84-27 111 3 27 33 28 136 23 180l-20 1c4-44 8-131-17-162-18-23-55-27-77-3-20 26-9 123-6 169Z" fill="url(#cotton)" stroke="#c6b38e" stroke-width="1.4"/>
+ <path d="M173 302c-4-50-18-151 10-175 22-21 61-18 83 7 22 26 26 112 25 165" fill="none" stroke="#b6a27b" stroke-width="1" opacity=".55"/>
+ <path d="M140 341c3 55 8 128 13 157m238-175c-7 73-2 161 5 192" fill="none" stroke="#fff7e5" stroke-width="5" opacity=".25"/>
+ <g fill="#365d3e" transform="translate(269 368) scale(.46)"><path d="M0 0C-42-42-92-32-82 2-74 30-34 24 0 0ZM0 0C42-42 92-32 82 2 74 30 34 24 0 0ZM-6 6-46 74-18 58 2 14ZM6 6 46 74 18 58-2 14Z"/><ellipse cy="2" rx="16" ry="13"/></g>
+ <text x="269" y="434" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#365d3e">RootedRibbons</text>
+ <text x="269" y="454" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" letter-spacing="2.5" fill="#365d3e">NURTURING FIRST STEPS</text>
+ <path d="M224 470h90" stroke="#365d3e" stroke-width=".8"/>
+ <text x="269" y="489" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" fill="#365d3e">Emergency baby essentials,</text>
+ <text x="269" y="503" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" fill="#365d3e">keeping families together.</text>
+ <path d="m401 305 33 17-5 70-33-16Z" fill="url(#checks)" stroke="#c99d89"/><path d="m401 308-5 68" stroke="#bb907d" stroke-width="1"/>
+ <path d="m411 326 10 2m-11 6 10 2m-11 6 10 2" stroke="#916f5c" opacity=".5"/>
+</g>
+</svg>
