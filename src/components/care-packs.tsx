@@ -16,6 +16,5 @@ export function CarePacks() {
       <div className="pack-category"><span className={`category-icon tone-${pack.tone}`}><Icon name={packIcons[pack.id]} /></span><span className="eyebrow">{pack.number} / {pack.label}</span></div>
       <div className="pack-card-copy"><h3>{pack.title}</h3><p>{pack.description}</p><details><summary>What’s inside <Icon name="plus" /></summary><ul>{pack.items.map(item => <li key={item}>{item}</li>)}</ul></details></div>
     </article>)}</div>
-    <p className="section-note">Our full-pack blueprint, not confirmed pilot contents. Supplies depend on availability. Clinical items and educational guidance will be reviewed with qualified local health partners.</p>
   </div></section>;
 }

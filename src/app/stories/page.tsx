@@ -2,10 +2,12 @@ import { PageHero } from '@/components/page-hero';
 import { StoryCard } from '@/components/content-cards';
 import { CallToAction } from '@/components/call-to-action';
 import { stories } from '@/lib/content';
-import { pageMetadata } from '@/lib/site';
+import { media } from '@/lib/media';
+import { metadataForPage } from '@/lib/seo';
+import { PageStructuredData } from '@/components/structured-data';
 
-export const metadata = pageMetadata('Stories & updates', 'Planning notes and programme explainers from RootedRibbons. Follow the work as the Nigeria pilot takes shape, with verified field updates to come.', '/stories');
+export const metadata = metadataForPage('stories');
 
 export default function Stories() {
-  return <><PageHero eyebrow="FROM THE ROOTS UP" title={<>Every beginning<br /><em>has a story.</em></>} description="Notes on what we’re building, why it matters, and how we’re thinking about care. A place for honest progress as our pilot takes shape." /><section className="wrap stories-section"><div className="editorial-notice"><span className="status-dot" /><p>These are planning notes and programme explainers. Field stories and verified impact updates will follow when there is work to report.</p></div><div className="three-grid">{stories.map((story) => <StoryCard story={story} key={story.slug} />)}</div></section><CallToAction /></>;
+  return <><PageStructuredData page="stories" /><PageHero eyebrow="FROM THE ROOTS UP" title={<>Every beginning<br /><em>has a story.</em></>} description="Understand the evidence behind our purpose, explore safer-sleep guidance, and learn how local care stations can connect practical help." image={media.storiesHero} variant="split" tone="sand" reverse /><section className="wrap stories-section"><div className="three-grid">{stories.map((story) => <StoryCard story={story} key={story.slug} />)}</div></section><CallToAction variant="split" image={media.storiesInvitation} eyebrow="FROM STORY TO ACTION" title={<>The next story<br /><em>could start with you.</em></>} note="Explore the reasons behind the care, then choose a practical way to take part." primary={{ href: '/get-involved', label: 'Get involved' }} /></>;
 }

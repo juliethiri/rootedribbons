@@ -1,39 +1,32 @@
 import { PageHero } from '@/components/page-hero';
 import { CarePacks } from '@/components/care-packs';
-import { PilotRoadmap } from '@/components/pilot-roadmap';
 import { SectionHeading } from '@/components/section-heading';
-import { ProgramCard } from '@/components/content-cards';
-import { StarterCalculator } from '@/components/starter-calculator';
-import { Budget } from '@/components/budget';
+import { ButtonLink } from '@/components/ui/button';
 import { CallToAction } from '@/components/call-to-action';
-import { programs } from '@/lib/content';
-import { pageMetadata } from '@/lib/site';
+import { MediaFrame } from '@/components/media-frame';
+import { media } from '@/lib/media';
+import { metadataForPage } from '@/lib/seo';
+import { PageStructuredData } from '@/components/structured-data';
 
-export const metadata = pageMetadata('Our work', 'Explore the RootedRibbons care-pack blueprint, Nigeria pilot, care-station plans, supplier budgets, and transparent reporting approach.', '/our-work');
+export const metadata = metadataForPage('work');
 
 export default function OurWork() {
   return <>
-    <PageHero eyebrow="OUR WORK · NIGERIA" title={<>Real essentials.<br /><em>A softer beginning.</em></>} description="A practical safety net for the first days of a new life. Here’s what we’re planning, how we intend to deliver it, and what the numbers mean." />
+    <PageStructuredData page="work" />
+    <PageHero eyebrow="CARE PACKS · NIGERIA" title={<>Free essentials.<br /><em>A kinder start.</em></>} description="Care packs designed for the first days with a newborn, from baby clothes and blankets to everyday care for mum. Help put the basics within reach for families facing hardship." image={media.workHero} variant="panel" action={{ href: '#care-packs', label: 'Explore the care pack' }} />
     <CarePacks />
-    <PilotRoadmap />
-    <section className="section surface"><div className="wrap">
-      <SectionHeading eyebrow="THE WORK WE’RE BUILDING" title={<>A pack is <em>only the beginning.</em></>} />
-      <div className="three-grid">{programs.map(program => <ProgramCard key={program.slug} program={program} />)}</div>
+    <section id="approach" className="surface"><div className="section wrap pilot-preview">
+      <MediaFrame image={media.workApproach} />
+      <div><p className="eyebrow">ROOTED IN COMMUNITY</p><h2>Care, closer<br /><em>to home.</em></h2><div className="prose"><p>Care should be easy to find and welcoming to approach. Our community model brings together local knowledge, accessible spaces, and connections with health workers to help put essentials within reach.</p><p>Listening to parents and volunteers helps shape support around everyday family life. A useful introduction, a welcoming space, or practical help with supplies can all make care easier to reach.</p><ButtonLink href="/get-involved#partner" variant="text">Help bring care closer</ButtonLink></div></div>
     </div></section>
     <section id="impact" className="section wrap impact-section">
-      <SectionHeading eyebrow="GOALS ARE NOT RESULTS" title={<>Trust starts with <em>being clear.</em></>}>We will publish verified results as the pilot operates. No distribution or health-outcome figures have been reported yet.</SectionHeading>
+      <SectionHeading eyebrow="THE VALUES BEHIND THE WORK" title={<>Care with <em>dignity at its heart.</em></>}>Useful essentials matter. So does the way they reach a family. These principles guide our approach to every pack and every connection.</SectionHeading>
       <div className="three-grid impact-grid">
-        <article><span className="eyebrow">PILOT GOAL</span><strong>100–200</strong><p>Mothers we aim to reach. A target, not an achieved result.</p></article>
-        <article><span className="eyebrow">DISTRIBUTION RESULTS</span><strong>Not yet reported</strong><p>Verified pack counts and distribution information will be shared when available.</p></article>
-        <article><span className="eyebrow">HEALTH OUTCOMES</span><strong>Not yet measured</strong><p>We will not equate packs distributed with lives saved or assume a change in mortality.</p></article>
+        <article><MediaFrame image={media.workFreeCare} className="impact-photo" /><span className="eyebrow">FREELY GIVEN</span><h3>Free care</h3><p>Essentials for families facing hardship, with no charge for a care pack.</p></article>
+        <article><MediaFrame image={media.workThoughtfulCare} className="impact-photo" /><span className="eyebrow">THOUGHTFULLY CHOSEN</span><h3>Chosen with care.</h3><p>Useful everyday essentials, with a mother’s comfort and her baby’s needs remembered together.</p></article>
+        <article><MediaFrame image={media.workCommunity} className="impact-photo" /><span className="eyebrow">ROOTED LOCALLY</span><h3>Community first</h3><p>Local knowledge, welcoming spaces, and thoughtful connections close to home.</p></article>
       </div>
-      <div className="reporting-note"><h3>What transparent reporting will look like.</h3><p>We intend to distinguish planned budgets from actual spend, record verified distribution totals, and share what we learn. Any future family stories or photography should be shared with informed permission. A first pilot report is not yet available.</p></div>
     </section>
-    <section className="calculator-section"><div className="wrap calculator-layout">
-      <div><p className="eyebrow">UNDERSTAND THE COST OF THE BASICS</p><h2>Care, considered.<br /><em>Numbers, explained.</em></h2><p>The quoted starter set is a practical starting point: 10 Maya small diapers and 40 Softcare wipes. Use the calculator to explore the supply budget.</p><p>This tool does not take payments. We are not accepting financial donations yet.</p></div>
-      <StarterCalculator />
-    </div></section>
-    <Budget />
-    <CallToAction />
+    <CallToAction variant="split" image={media.workInvitation} eyebrow="SMALL ESSENTIALS. SHARED CARE." title={<>Help fill<br /><em>the next pack.</em></>} note="Contribute an item, share a space, or give a few hours. Practical help moves a pack from a list to a family." primary={{ href: '/get-involved#supplies', label: 'Contribute supplies' }} />
   </>;
 }

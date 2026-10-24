@@ -1,8 +1,11 @@
 import type { MetadataRoute } from 'next';
 import { site } from '@/lib/site';
-import { programs, stories } from '@/lib/content';
+import { stories } from '@/lib/content';
+import { seoPages } from '@/lib/seo';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ['', '/about', '/our-work', '/get-involved', '/stories', '/contact', '/privacy', ...programs.map((program) => `/our-work/${program.slug}`), ...stories.map((story) => `/stories/${story.slug}`)];
-  return routes.map((path) => ({ url: `${site.url}${path}`, changeFrequency: 'monthly', priority: path === '' ? 1 : 0.7 }));
+  return [
+    ...Object.values(seoPages).map(({ path }) => ({ url: new URL(path, site.url).href })),
+    ...stories.map((story) => ({ url: `${site.url}/stories/${story.slug}`, ...(story.publishedAt ? { lastModified: story.publishedAt } : {}) })),
+  ];
 }

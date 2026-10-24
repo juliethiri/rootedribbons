@@ -1,21 +1,18 @@
-import Image, { getImageProps } from 'next/image';
+import Image from 'next/image';
 import type { EditorialImage } from '@/lib/content';
+import { ExternalLink } from '@/components/ui/external-link';
 
-/** All temporary media is local and visibly identified, including when cropped. */
-export function MediaFrame({ image, mobileImage, caption, className = '', priority = false }: {
+/** Documentary photographs retain linked attribution; illustrations stand alone. */
+export function MediaFrame({ image, className = '', priority = false, sizes = '(min-width: 1000px) 50vw, 100vw' }: {
   image: EditorialImage;
-  mobileImage?: EditorialImage;
-  caption?: string;
   className?: string;
   priority?: boolean;
+  sizes?: string;
 }) {
-  const placeholder = image.src.startsWith('/media/placeholders/') || mobileImage?.src.startsWith('/media/placeholders/');
-  const mobile = mobileImage ? getImageProps({ ...mobileImage, sizes: '100vw' }).props : undefined;
   const picture = <Image src={image.src} alt={image.alt} width={image.width} height={image.height}
-    sizes={mobileImage ? '100vw' : '(min-width: 1000px) 50vw, 100vw'} loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} />;
-  return <figure className={`media-frame ${className}`}>
-    {mobile ? <picture><source media="(max-width: 699px)" srcSet={mobile.srcSet || mobile.src} sizes="100vw" />{picture}</picture> : picture}
-    {placeholder && <span className="media-label">Image placeholder · Photography to follow</span>}
-    {(caption || image.credit) && <figcaption>{caption || image.credit}</figcaption>}
+    sizes={sizes} preload={priority} />;
+  return <figure data-image-kind={image.kind ?? 'photograph'} data-country={image.kind !== 'illustration' ? image.country : undefined} className={`photo-frame ${image.height > image.width * 1.15 ? 'photo-portrait' : ''} ${className}`}>
+    {picture}
+    {image.kind !== 'illustration' && <figcaption><p>{image.caption}</p><p>{image.credit}. <ExternalLink href={image.source.url}>{image.source.title}</ExternalLink>. <ExternalLink href={image.licence.url}>{image.licence.label}</ExternalLink>.</p></figcaption>}
   </figure>;
 }

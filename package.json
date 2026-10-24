@@ -5,6 +5,7 @@
   "type": "module",
   "engines": { "node": ">=22.0.0 <23 || >=24.0.0 <25" },
   "scripts": {
+    "brand": "python3 scripts/generate-brand.py",
     "dev": "next dev --hostname 0.0.0.0",
     "build": "next build",
     "start": "next start --hostname 0.0.0.0",
