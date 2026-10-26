@@ -2,11 +2,11 @@ import type { Story } from '@/lib/content';
 import { pageMetadata, site } from '@/lib/site';
 
 export const seoPages = {
-  home: { path: '/', title: 'Baby Essentials for Mothers & Newborns in Nigeria', description: 'Free baby essentials for mothers and newborns in Nigeria. Explore RootedRibbons care packs and help through volunteering, supplies, and local connections.' },
+  home: { path: '/', title: 'Maternal & Baby Essentials in Nigeria', description: 'Maternal and baby essentials and practical support for families in Nigeria. Help RootedRibbons bring care through community pop-ups.' },
   why: { path: '/our-why', title: 'Our Mission & Maternal Care in Nigeria', description: 'Discover the mission behind RootedRibbons, the need for maternal and newborn support in Nigeria, and why practical essentials and community care matter.' },
-  work: { path: '/our-work', title: 'Care Packs for Mothers & Newborns', description: 'Explore RootedRibbons care packs: baby clothing, blankets, delivery supplies, everyday care for mum, and guidance, supported by community connections.' },
-  involved: { path: '/get-involved', title: 'Volunteer, Share Supplies & Partner With Us', description: 'Help mothers and newborns in Nigeria. Volunteer your time, contribute baby essentials, or introduce a community partner or welcoming local space.' },
-  stories: { path: '/stories', title: 'Research, Safer Sleep & Community Care', description: 'Explore the evidence behind maternal and newborn care in Nigeria, practical guidance on safer sleep and SIDS, and the role of local donation hubs.' },
+  work: { path: '/our-work', title: 'Everyday Essentials & Community Pop-ups', description: 'Explore RootedRibbons’ approach: maternal and baby essentials and practical information, shared through locally hosted pop-ups in Nigeria.' },
+  involved: { path: '/get-involved', title: 'Volunteer, Share Supplies & Host a Pop-up', description: 'Help mothers and babies in Nigeria. Volunteer, contribute maternal and baby essentials, connect local support, or offer a space for a community pop-up.' },
+  stories: { path: '/stories', title: 'Research, Safer Sleep & Community Care', description: 'Explore the evidence behind maternal and newborn care in Nigeria, practical guidance on safer sleep and SIDS, and the thinking behind community pop-ups.' },
   privacy: { path: '/privacy', title: 'Privacy Policy', description: 'Read how RootedRibbons uses and retains website and enquiry information, works with service providers, and handles privacy rights and requests.' },
 } as const;
 

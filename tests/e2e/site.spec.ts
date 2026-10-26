@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-const routes = ['/', '/our-why', '/our-work', '/get-involved', '/stories', '/privacy', '/stories/why-the-first-days-matter', '/stories/safer-sleep-and-sids', '/stories/building-a-care-station'];
+const routes = ['/', '/our-why', '/our-work', '/get-involved', '/stories', '/privacy', '/stories/why-the-first-days-matter', '/stories/safer-sleep-and-sids', '/stories/bringing-essentials-closer'];
 
 test('all content routes serve unique SEO, one h1, and valid mobile layouts', async ({ page }) => {
   const errors: string[] = [];
@@ -40,11 +40,11 @@ test('homepage introduces the mission and values with concise work and involveme
   await page.goto('/');
   await expect(page.getByRole('heading', { name: 'No parent should have to choose between the essentials.' })).toBeVisible();
   await expect(page.getByText('Every beginning matters.', { exact: true })).toBeVisible();
-  await expect(page.getByText('Free essentials, without judgement.', { exact: true })).toBeVisible();
-  await expect(page.locator('#about')).toContainText('practical, free essentials');
+  await expect(page.getByText('A gift, without judgement.', { exact: true })).toBeVisible();
+  await expect(page.locator('#about')).toContainText('everyday essentials and clear information');
   await expect(page.locator('#about').getByRole('link', { name: 'Our why & mission' })).toHaveAttribute('href', '/our-why');
-  await expect(page.locator('.home-community a, .hero-context a')).toHaveCount(0);
-  await expect(page.locator('.pilot-preview')).toContainText('practical essentials closer to families in Nigeria');
+  await expect(page.locator('.home-community a')).toHaveCount(0);
+  await expect(page.locator('.pilot-preview')).toContainText('The first days with a newborn are busy enough without worrying where the basics will come from.');
   await expect(page.locator('.hero-documentary img')).toHaveAttribute('alt', 'A mother smiles as her baby crawls on a woven rug, with nappies, wipes, and a care bag nearby in a sunlit home.');
   await expect(page.locator('.pilot-preview img')).toHaveAttribute('alt', 'A mother carrying her baby on her back hands a soft care bag to a smiling health worker at a clinic desk.');
   await expect(page.locator('.care-feature img')).toHaveAttribute('alt', 'A mother smiles over the wooden rail of a cot where her baby rests, with a mosquito net draped around the cot.');
@@ -54,15 +54,22 @@ test('homepage introduces the mission and values with concise work and involveme
   await expect(page.locator('.home-involvement img')).toHaveAttribute('alt', 'A mother in a navy dress cradles her newborn on a patterned bed, with nappies, wipes, baby clothes, and a care bag nearby.');
   await expect(page.locator('.home-involvement [data-image-kind="illustration"]')).toHaveCount(1);
   await expect(page.locator('.home-involvement figcaption')).toHaveCount(0);
-  await expect(page.locator('a svg[data-icon^="arrow-"], button svg[data-icon^="arrow-"]')).toHaveCount(0);
+  await expect(page.locator('main a svg[data-icon^="arrow-"], main button svg[data-icon^="arrow-"]')).toHaveCount(0);
+  await expect(page.locator('.footer-credit')).toContainText('Juliet Edjere');
+  await expect(page.locator('.footer-credit')).toHaveAttribute('href', 'https://julietedjere.com/');
 });
 
-test('Our work explains care packs and community support while Get involved offers practical actions', async ({ page }) => {
+test('Our work explains everyday essentials and community pop-ups while Get involved offers practical actions', async ({ page }) => {
   await page.goto('/our-work');
-  await expect(page.locator('#care-packs')).toHaveCount(1);
+  await expect(page.locator('#essentials')).toHaveCount(1);
   await expect(page.locator('#approach')).toContainText('Care, closer');
-  await expect(page.locator('#approach').getByRole('link', { name: 'Help bring care closer' })).toHaveAttribute('href', '/get-involved#partner');
-  for (const principle of ['Free care', 'Chosen with care.', 'Community first']) {
+  await expect(page.locator('#approach').getByRole('link', { name: 'Help bring care closer' })).toHaveAttribute('href', '/get-involved#host-pop-up');
+  await expect(page.locator('#approach')).toContainText('Care should be easy to find');
+  await expect(page.locator('#essentials')).not.toContainText(/razor blades|chlorhexidine|surgical gloves|medicated soap/i);
+  for (const category of ['Maternal care', 'Baby hygiene', 'Baby clothing', 'Practical support']) {
+    await expect(page.locator('#essentials').getByRole('heading', { name: category, exact: true })).toBeVisible();
+  }
+  for (const principle of ['With respect.', 'Chosen with care.', 'Community first']) {
     await expect(page.locator('#impact')).toContainText(principle);
   }
   await expect(page.locator('#costs, #budget, .calculator')).toHaveCount(0);
@@ -74,21 +81,21 @@ test('Our work explains care packs and community support while Get involved offe
   await expect(page.locator('#partner [data-image-kind="illustration"]')).toHaveCount(1);
   await expect(page.locator('.involvement-list article')).toHaveCount(4);
   await expect(page.locator('#partner').getByRole('heading')).toHaveText('Bring care closer.');
-  await expect(page.locator('#care-station').getByRole('heading')).toHaveText('Host a care station.');
-  await expect(page.locator('#care-station')).toContainText('local donation hub');
+  await expect(page.locator('#host-pop-up').getByRole('heading')).toHaveText('Host a pop-up.');
+  await expect(page.locator('#host-pop-up')).toContainText('collect supplies and ask questions');
   await expect(page.locator('#partner img').last()).toHaveAttribute('alt', 'Pregnant women sit and stand in a sunlit antenatal waiting room while health workers assist at a desk.');
   await expect(page.locator('#partner figcaption')).toHaveCount(0);
   await expect(page.locator('.page-hero-card figcaption, #volunteer figcaption')).toHaveCount(0);
-  for (const id of ['volunteer', 'partner', 'supplies', 'care-station']) {
+  for (const id of ['volunteer', 'partner', 'supplies', 'host-pop-up']) {
     await expect(page.locator(`#${id}`).getByRole('button', { name: /Enquire|Discuss|Ask about/ })).toHaveAttribute('aria-haspopup', 'dialog');
     await expect(page.locator(`#${id} img`)).toHaveCount(1);
   }
   await expect(page.locator('.calculator, .pilot-steps, .closing')).toHaveCount(0);
   await expect(page.locator('#supplies button')).toHaveCount(1);
   await page.goto('/our-work');
-  await page.locator('.page-hero-panel').getByRole('link', { name: 'Explore the care pack' }).click();
-  await expect(page).toHaveURL(/\/our-work#care-packs$/);
-  await expect(page.locator('#care-packs')).toBeInViewport();
+  await page.locator('.page-hero-panel').getByRole('link', { name: 'Explore the essentials' }).click();
+  await expect(page).toHaveURL(/\/our-work#essentials$/);
+  await expect(page.locator('#essentials')).toBeInViewport();
 });
 
 test('our why gives dated national estimates, maternal support context, and primary sources', async ({ page }) => {
@@ -104,7 +111,7 @@ test('our why gives dated national estimates, maternal support context, and prim
   await expect(why.locator('.why-stat').nth(1)).toContainText('2024');
   await expect(why).toContainText('physical recovery');
   await expect(why).toContainText('mental health');
-  await expect(why).toContainText('skilled maternity and newborn services');
+  await expect(why).toContainText('skilled maternity and newborn care');
   await why.locator('.research-sources summary').click();
   await expect(why.locator('.research-source-body li')).toHaveCount(8);
   await expect(why.getByRole('link', { name: 'Nigeria: maternal mortality ratio, modelled estimate' })).toHaveAttribute('href', 'https://data.worldbank.org/indicator/SH.STA.MMRT?locations=NG');
@@ -127,21 +134,21 @@ test('safer-sleep guidance is sourced and available alongside practical care inf
 
 test('the dedicated mission page keeps the purpose central and explains the personal roots of the idea', async ({ page, request }) => {
   await page.goto('/our-why');
-  await expect(page.locator('#mission')).toContainText('free, useful essentials');
+  await expect(page.locator('#mission')).toContainText('maternal and baby essentials');
   await expect(page.locator('#mission')).toContainText('OUR VISION');
-  await expect(page.locator('.mission-beliefs')).toContainText('no family’s story shared without informed permission');
-  await expect(page.locator('#roots').getByRole('heading', { name: 'Every movement starts somewhere.' })).toBeVisible();
+  await expect(page.locator('.mission-beliefs')).toContainText('No family’s story is shared without permission');
+  await expect(page.locator('#roots').getByRole('heading', { name: 'It started with a question.' })).toBeVisible();
   await expect(page.locator('#roots')).toContainText('no family should have to start without the basics');
-  await expect(page.locator('#roots')).toContainText('the catalyst behind this initiative');
+  await expect(page.locator('#roots')).toContainText('long-held wish to help children');
   await expect(page.locator('#roots')).not.toContainText(/founder|founded by|planning notes/i);
-  await expect(page.locator('#roots')).toContainText('Becoming a mother in 2025');
+  await expect(page.locator('#roots')).toContainText('Becoming a mother');
   await expect(page.locator('#roots')).not.toContainText(/founded in 2015|founded in 2019|established in 2019|postpartum depression|business strategies|WORK!|\.docx/i);
   await expect(page.locator('#roots').getByRole('link', { name: 'Juliet Edjere' })).toHaveAttribute('href', 'https://julietedjere.com/');
   await expect(page.locator('#main-navigation a[href="/our-why"]')).toHaveAttribute('aria-current', 'page');
   expect(await (await request.get('/sitemap.xml')).text()).toContain('https://rootedribbons.com/our-why');
   await page.goto('/our-work');
   await expect(page.locator('#why, #mission, #roots')).toHaveCount(0);
-  await expect(page.locator('#care-packs')).toHaveCount(1);
+  await expect(page.locator('#essentials')).toHaveCount(1);
 });
 
 test('approved logo, matching favicons, and soft buttons are present', async ({ page, request }) => {
@@ -186,6 +193,7 @@ test('removed programme URLs return 404 without redirects and stay out of the si
     '/our-work/first-steps-care-packs',
     '/our-work/community-care-stations',
     '/our-work/lasting-community-support',
+    '/stories/building-a-care-station',
   ];
   const sitemap = await (await request.get('/sitemap.xml')).text();
   for (const source of removed) {
@@ -253,7 +261,7 @@ test('editorial images are Nigeria-only, load correctly, and each have one publi
   for (const filename of ['nigeria-newborn-celebration.jpg', 'nigeria-abuja-mother-baby.jpg', 'nigeria-bedside-cot-illustration.jpg', 'Gemini_Generated_Image_wopiftwopiftwopi.jpeg']) {
     expect((await page.request.get(`/media/${filename}`)).status()).toBe(404);
   }
-  await page.goto('/stories/building-a-care-station');
+  await page.goto('/stories/bringing-essentials-closer');
   await expect(page.locator('.hero-documentary img')).toHaveAttribute('alt', 'Expectant parents wait in a bright maternity clinic while a health worker speaks with a pregnant woman.');
   await expect(page.locator('.story-body-photo')).toHaveCount(1);
   expect((await page.request.get('/media/nigeria-grandmother-newborn.jpg')).status()).toBe(404);
@@ -317,7 +325,7 @@ test('Our work uses six distinct illustrations and rejected imagery is absent si
   await expect(page.locator('main .photo-frame')).toHaveCount(6);
   await expect(page.locator('main .photo-frame[data-image-kind="illustration"]')).toHaveCount(6);
   await expect(page.locator('.closing img')).toHaveAttribute('src', /nigeria-expectant-mother-illustration/);
-  await expect(page.locator('#approach img')).toHaveAttribute('alt', 'Maternity pads, nappies, wipes, folded cloths, and other care essentials arranged on patterned fabric beside a bed.');
+  await expect(page.locator('#approach img')).toHaveAttribute('alt', 'A baby in a cream bodysuit rests on a soft patterned blanket in warm window light.');
   await expect(page.locator('.impact-photo')).toHaveCount(3);
   await expect(page.locator('.impact-photo').last().locator('img')).toHaveAttribute('alt', 'A mother and an older woman share a quiet moment with a baby at home.');
   expect((await page.request.get('/media/nigeria-community-planning-illustration.jpg')).status()).toBe(404);
@@ -409,9 +417,9 @@ test('contact popup supports mobile navigation, focus containment, and dismissal
     await page.mouse.click(4, 4);
     await expect(modal).not.toBeVisible();
   }
-  await page.goto('/stories/building-a-care-station');
-  await expect(page.locator('.editorial-body')).toContainText('local donation hub');
-  await page.getByRole('button', { name: 'Discuss hosting a care station' }).click();
+  await page.goto('/stories/bringing-essentials-closer');
+  await expect(page.locator('.editorial-body')).toContainText('locally hosted pop-up');
+  await page.getByRole('button', { name: 'Discuss hosting a pop-up' }).click();
   await expect(page.getByRole('dialog')).toBeVisible();
 });
 
@@ -433,7 +441,7 @@ test('research articles replace repetitive explainers and retain distinct eviden
   await expect(page.locator('.story-body-photo img').last()).toHaveAttribute('src', /nigeria-everyday-supplies-detail-illustration/);
   await expect(page.locator('.story-body-photo[data-image-kind="illustration"]')).toHaveCount(2);
   await expect(page.locator('main figcaption')).toHaveCount(0);
-  await expect(page.locator('.closing a')).toHaveAttribute('href', '/our-work#care-packs');
+  await expect(page.locator('.closing a')).toHaveAttribute('href', '/our-work#essentials');
   await page.goto('/get-involved#supplies');
   await page.locator('#supplies').getByRole('button', { name: 'Ask about contributing supplies' }).click();
   await expect(page).toHaveURL(/\/get-involved#supplies$/);
@@ -480,7 +488,7 @@ test('pack disclosures remain usable without JavaScript', async ({ browser }) =>
   await page.goto('http://127.0.0.1:3100/our-work');
   const pack = page.locator('.pack-card').first();
   await pack.locator('summary').click();
-  await expect(pack.getByText('Chlorhexidine gel')).toBeVisible();
+  await expect(pack.getByText('Maternity sanitary pads', { exact: true })).toBeVisible();
   await context.close();
 });
 
@@ -521,7 +529,7 @@ test('interface icons stay inline, decorative, and consistently sized', async ({
     await page.setViewportSize({ width, height: 900 });
     for (const route of ['/', '/our-work', '/get-involved']) {
       await page.goto(route);
-      const icons = await page.locator('svg.icon').evaluateAll(elements => elements.map(element => {
+      const icons = await page.locator('svg.icon').evaluateAll(elements => elements.filter(element => !element.closest('.footer-credit')).map(element => {
         const style = getComputedStyle(element);
         return { width: style.width, height: style.height, viewBox: element.getAttribute('viewBox'), hidden: element.getAttribute('aria-hidden'), fill: element.getAttribute('fill'), source: element.querySelector('use, image') !== null };
       }));

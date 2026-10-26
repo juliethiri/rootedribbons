@@ -29,20 +29,20 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
     'why-the-first-days-matter': {
       eyebrow: 'FROM EVIDENCE TO EVERYDAY CARE',
       title: <>Understand the need.<br /><em>Find a useful role.</em></>,
-      note: 'Explore the care-pack approach and the everyday needs each category is designed around.',
-      primary: { href: '/our-work#care-packs', label: 'Explore the care pack' },
+      note: 'See the essentials we provide and how local pop-ups bring them closer.',
+      primary: { href: '/our-work#essentials', label: 'Explore the essentials' },
     },
     'safer-sleep-and-sids': {
       eyebrow: 'KEEP LEARNING',
-      title: <>Clear information.<br /><em>Everyday care.</em></>,
-      note: 'Explore the NIH guidance on sleep spaces, feeding, and the routines that help reduce sleep-related risks.',
+      title: <>Clear information.<br /><em>Practical steps.</em></>,
+      note: 'Read the NIH guidance on sleep spaces, feeding, and routines that help reduce risk.',
       primary: { href: 'https://safetosleep.nichd.nih.gov/reduce-risk/reduce', label: 'Read the safer-sleep guidance' },
     },
-    'building-a-care-station': {
-      eyebrow: 'MAKE ROOM FOR CARE',
-      title: <>A welcoming space.<br /><em>A closer connection.</em></>,
-      note: 'Offer a local donation hub, or introduce a space where neighbours could contribute baby essentials.',
-      primary: { contact: true, label: 'Discuss hosting a care station' },
+    'bringing-essentials-closer': {
+      eyebrow: 'OFFER A SPACE',
+      title: <>A welcoming room.<br /><em>Essentials close by.</em></>,
+      note: 'Offer a welcoming community space, or introduce a local host for an essentials pop-up.',
+      primary: { contact: true, label: 'Discuss hosting a pop-up' },
     },
   };
   const cta = storyCtas[story.slug];

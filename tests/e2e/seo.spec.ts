@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 const origin = 'https://rootedribbons.com';
-const routes = ['/', '/our-why', '/our-work', '/get-involved', '/stories', '/privacy', '/stories/why-the-first-days-matter', '/stories/safer-sleep-and-sids', '/stories/building-a-care-station'];
+const routes = ['/', '/our-why', '/our-work', '/get-involved', '/stories', '/privacy', '/stories/why-the-first-days-matter', '/stories/safer-sleep-and-sids', '/stories/bringing-essentials-closer'];
 
 test('search and social metadata agree and structured data identifies every content page', async ({ page }) => {
   const descriptions = new Set<string>();

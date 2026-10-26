@@ -11,7 +11,7 @@ const sections: ContentSection[] = [
   {
     heading: 'Who we are and what this covers.',
     paragraphs: [
-      'RootedRibbons is an initiative focused on free practical essentials and community care for mothers and newborns in Nigeria. This policy explains how we handle personal information connected with this website and enquiries sent to us.',
+      'RootedRibbons is an initiative focused on practical essentials and community care for mothers and newborns in Nigeria. This policy explains how we handle personal information connected with this website and enquiries sent to us.',
       'The RootedRibbons team is responsible for how information received through our enquiries is used. You can contact us using the button below with questions about this policy or your information.',
     ],
   },

@@ -42,14 +42,14 @@ Brand logos and interface icons are reusable identity assets.
 | Get involved hero | nigeria-mother-feeding-baby-illustration.jpg | User-supplied Gemini illustration |
 | Get involved time and skills | nigeria-folding-baby-clothes-illustration.jpg | Existing AI illustration |
 | Why the first days matter, skilled care section | nigeria-pregnancy-veranda-illustration.jpg | User-supplied Gemini illustration |
-| Get involved, host a care station | nigeria-expectant-mother-clinic-illustration.jpg | User-supplied Gemini illustration |
+| Get involved, host a pop-up | nigeria-expectant-mother-clinic-illustration.jpg | User-supplied Gemini illustration |
 | Get involved local connections, clinic image | nigeria-antenatal-waiting-room-illustration.jpg | User-supplied AI illustration |
 | Get involved supplies | nigeria-soft-layers-illustration.jpg | Existing AI illustration |
 | Why the first days matter, hero | nigeria-mother-cradling-newborn-illustration.jpg | User-supplied Gemini illustration |
 | Stories closing invitation | nigeria-care-planning-illustration.jpg | Existing AI illustration |
-| What makes a care station, donated items section | nigeria-packing-together-illustration.jpg | Existing AI illustration |
+| Bringing essentials closer, useful items section | nigeria-packing-together-illustration.jpg | Existing AI illustration |
 | Why the first days matter, mum’s recovery section | nigeria-everyday-supplies-detail-illustration.jpg | User-supplied Gemini illustration, cropped detail |
-| What makes a care station, hero | nigeria-maternity-clinic-illustration.jpg | User-supplied Gemini illustration |
+| Bringing essentials closer, hero | nigeria-maternity-clinic-illustration.jpg | User-supplied Gemini illustration |
 | Stories and updates hero | nigeria-laughing-baby-illustration.jpg | User-supplied Gemini illustration |
 | Safer sleep, clearer guidance, hero | nigeria-newborn-in-cot-illustration.jpg | User-supplied Gemini illustration |
 | Our why, roots of the idea | nigeria-mother-newborn-illustration.jpg | Existing AI illustration |
@@ -116,21 +116,23 @@ Home's involvement feature uses `Gemini_Generated_Image_95l7k295l7k295l7.jpeg`, 
 as `nigeria-newborn-essentials-at-home-illustration.jpg`. The previous
 intergenerational family-care illustration now appears once in Our work's
 community card. These illustrative
-scenes do not document beneficiaries, supplied care packs, or completed services.
+scenes do not document beneficiaries, supplied essentials, or completed services.
 Original dimensions, processing, and hashes are recorded in `illustrations.json`.
 
 The retired mother-and-baby essentials image came from the user-supplied
 `Gemini_Generated_Image_3bnuj33bnuj33bnu.jpeg`,
 optimised as `nigeria-mother-baby-essentials-illustration.jpg`. This is an
-illustrative family scene, not a documented beneficiary or supplied care pack.
+illustrative family scene, not a documented beneficiary or supplied essentials.
 It is retained with zero placements after the newborn-in-cot image replaced it.
 Original dimensions, processing, and hashes are recorded in `illustrations.json`.
 
-Get involved's care-station section uses `Gemini_Generated_Image_7firsd7firsd7fir.jpeg`,
+Get involved's host-a-pop-up section uses `Gemini_Generated_Image_g0aff6g0aff6g0af.jpeg`,
 proportionally resized to 1195 × 1600 and optimised as
 `nigeria-expectant-mother-clinic-illustration.jpg`. The full portrait composition
-is preserved without cropping. Its source dimensions and hashes are recorded in
-`illustrations.json`. It is an illustration, not a documented visitor or partner facility.
+is preserved without cropping. It shows a health worker handing a bag of baby
+supplies to a mother in a clinic. Its source dimensions and hashes are recorded in
+`illustrations.json`. It is an illustration, not a documented visitor, partner
+facility, or distribution.
 
 The Our work approach section uses `Gemini_Generated_Image_4xvumo4xvumo4xvu.jpeg`,
 proportionally resized and optimised as `nigeria-birth-care-essentials-illustration.jpg`.
@@ -141,7 +143,7 @@ and processed versions are retained outside public assets, with zero placements.
 Home's community feature uses `Gemini_Generated_Image_n6o6cjn6o6cjn6o6.jpeg`,
 optimised as `nigeria-care-pack-handover-illustration.jpg`. Our work's community
 card uses the intergenerational family-care illustration. The packing
-illustration appears in “What makes a care station?”. None of these scenes
+illustration appears in “Bringing essentials closer.” None of these scenes
 documents RootedRibbons participants, distributions, or completed activities.
 Original dimensions, processing, and hashes are recorded in `illustrations.json`.
 

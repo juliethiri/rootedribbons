@@ -27,11 +27,12 @@ If Chromium is not installed, run `npx playwright install chromium` once.
 ## Content and routes
 
 Main pages: Home, Our why & mission, Our work, Get involved, Stories,
-and Privacy. Contact opens in a shared modal. Home introduces the purpose, care packs, and ways to help.
+and Privacy. Contact opens in a shared modal. Home introduces the purpose, everyday essentials, locally hosted pop-ups, and ways to help.
 Our why & mission (`/our-why`) owns the detailed mission, vision, evidence,
-and a short account of the idea's roots. Our work explains the care-pack
-programme and the values behind community care.
-Get involved offers volunteering, partnerships, supplies, and local donation-hub hosting.
+and a short account of the idea's roots. Our work explains the essentials
+selection, community pop-up approach, and values behind the support.
+Get involved offers volunteering, partnerships, supplies, and pop-up hosting
+at `#host-pop-up`. The essentials section is at `/our-work#essentials`.
 The former About page is removed. Home's `#about` section is a brief introduction
 linking to the dedicated Our why & mission page.
 Programme content is contained in Our work and Get involved. The former nested
@@ -42,6 +43,8 @@ sitemap, and robots are generated in `src/app/`.
 The three journal articles have distinct research, safer-sleep, and community-care
 roles. Sources are linked within the relevant sections, review dates are displayed
 separately from publication dates, and reading times are calculated from the text.
+The community article now explains hosted pop-ups at
+`/stories/bringing-essentials-closer`.
 
 Explanatory sections do not need a link by default. Keep meaningful pack-content
 and contribution anchors, one main action in each closing invitation, and the
@@ -100,7 +103,7 @@ All documentary photographs show people and settings verified as Nigerian.
 Choose warm, appealing images of pregnancy, babies, family life, and everyday care.
 The `/our-why` hero focuses on a baby; Home and Our work use recovered existing
 Nigerian-themed AI illustrations. Our work's images illustrate the proposed
-care packs, packing, and community approach, rather than documenting activities.
+essentials, packing, and community approach, rather than documenting activities.
 Each editorial image has one public placement across the entire site. Story
 previews, related-story cards, shared calls to action, and the brand-review board
 are text-led or use brand graphics, so they do not repeat editorial images.

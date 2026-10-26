@@ -13,20 +13,20 @@ export const metadata = metadataForPage('work');
 export default function OurWork() {
   return <>
     <PageStructuredData page="work" />
-    <PageHero eyebrow="CARE PACKS · NIGERIA" title={<>Free essentials.<br /><em>A kinder start.</em></>} description="Care packs designed for the first days with a newborn, from baby clothes and blankets to everyday care for mum. Help put the basics within reach for families facing hardship." image={media.workHero} variant="panel" action={{ href: '#care-packs', label: 'Explore the care pack' }} />
+    <PageHero eyebrow="CARE PACKS & COMMUNITY POP-UPS" title={<>Everyday essentials.<br /><em>A kinder start.</em></>} description="We bring maternal and baby care packs, plus practical information, to familiar community spaces for mothers and families in Nigeria. Help put the basics within reach." image={media.workHero} variant="panel" action={{ href: '#essentials', label: 'Explore the essentials' }} />
     <CarePacks />
     <section id="approach" className="surface"><div className="section wrap pilot-preview">
       <MediaFrame image={media.workApproach} />
-      <div><p className="eyebrow">ROOTED IN COMMUNITY</p><h2>Care, closer<br /><em>to home.</em></h2><div className="prose"><p>Care should be easy to find and welcoming to approach. Our community model brings together local knowledge, accessible spaces, and connections with health workers to help put essentials within reach.</p><p>Listening to parents and volunteers helps shape support around everyday family life. A useful introduction, a welcoming space, or practical help with supplies can all make care easier to reach.</p><ButtonLink href="/get-involved#partner" variant="text">Help bring care closer</ButtonLink></div></div>
+      <div><p className="eyebrow">ROOTED IN COMMUNITY</p><h2>Care, closer<br /><em>to home.</em></h2><div className="prose"><p>Care should be easy to find and welcoming to approach. Our community model brings together local knowledge, accessible spaces, and connections with health workers to help put essentials within reach.</p><p>Listening to parents and volunteers helps shape support around everyday family life. A useful introduction, a welcoming space, or practical help with supplies can all make care easier to reach.</p><ButtonLink href="/get-involved#host-pop-up" variant="text">Help bring care closer</ButtonLink></div></div>
     </div></section>
     <section id="impact" className="section wrap impact-section">
-      <SectionHeading eyebrow="THE VALUES BEHIND THE WORK" title={<>Care with <em>dignity at its heart.</em></>}>Useful essentials matter. So does the way they reach a family. These principles guide our approach to every pack and every connection.</SectionHeading>
+      <SectionHeading eyebrow="WHAT CARE SHOULD FEEL LIKE" title={<>Care with <em>dignity at its heart.</em></>}>The essentials matter. So does the way a family receives them. This is what we bring to every pop-up.</SectionHeading>
       <div className="three-grid impact-grid">
-        <article><MediaFrame image={media.workFreeCare} className="impact-photo" /><span className="eyebrow">FREELY GIVEN</span><h3>Free care</h3><p>Essentials for families facing hardship, with no charge for a care pack.</p></article>
-        <article><MediaFrame image={media.workThoughtfulCare} className="impact-photo" /><span className="eyebrow">THOUGHTFULLY CHOSEN</span><h3>Chosen with care.</h3><p>Useful everyday essentials, with a mother’s comfort and her baby’s needs remembered together.</p></article>
-        <article><MediaFrame image={media.workCommunity} className="impact-photo" /><span className="eyebrow">ROOTED LOCALLY</span><h3>Community first</h3><p>Local knowledge, welcoming spaces, and thoughtful connections close to home.</p></article>
+        <article><MediaFrame image={media.workFreeCare} className="impact-photo" /><span className="eyebrow">A GIFT</span><h3>With respect.</h3><p>Maternal and baby essentials for families in Nigeria, made possible by supporters.</p></article>
+        <article><MediaFrame image={media.workThoughtfulCare} className="impact-photo" /><span className="eyebrow">THOUGHTFULLY CHOSEN</span><h3>Chosen with care.</h3><p>Everyday essentials for a mother’s comfort and her baby’s needs.</p></article>
+        <article><MediaFrame image={media.workCommunity} className="impact-photo" /><span className="eyebrow">ROOTED LOCALLY</span><h3>Community first</h3><p>Local community, familiar rooms, and essentials close to home.</p></article>
       </div>
     </section>
-    <CallToAction variant="split" image={media.workInvitation} eyebrow="SMALL ESSENTIALS. SHARED CARE." title={<>Help fill<br /><em>the next pack.</em></>} note="Contribute an item, share a space, or give a few hours. Practical help moves a pack from a list to a family." primary={{ href: '/get-involved#supplies', label: 'Contribute supplies' }} />
+    <CallToAction variant="split" image={media.workInvitation} eyebrow="SMALL ESSENTIALS. SHARED CARE." title={<>Put the basics<br /><em>within reach.</em></>} note="Lend a hand, introduce us to a local community, or contribute supplies. Every session needs supplies sorted and families welcomed." primary={{ href: '/get-involved', label: 'Lend a hand' }} />
   </>;
 }

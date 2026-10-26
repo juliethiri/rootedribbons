@@ -11,7 +11,7 @@ const groups = [
   { route: '/our-why', grid: '.why-care-grid', card: 'article', parts: ['.eyebrow', 'h3', 'p'] },
   { route: '/our-why', grid: '.sdg-grid', card: 'article', parts: ['.eyebrow', 'h3', '.sdg-goal-body', '.source-link'] },
   { route: '/stories', grid: '.three-grid', card: 'article', parts: storyParts },
-  ...['why-the-first-days-matter', 'safer-sleep-and-sids', 'building-a-care-station'].map(slug => ({
+  ...['why-the-first-days-matter', 'safer-sleep-and-sids', 'bringing-essentials-closer'].map(slug => ({
     route: `/stories/${slug}`, grid: '.two-grid', card: 'article', parts: storyParts,
   })),
 ];
@@ -89,7 +89,7 @@ test('story cards have one link and work across the card by pointer and keyboard
   await expect(page).toHaveURL(destination!);
 });
 
-test('care-pack cards stay aligned when disclosures open independently', async ({ page }) => {
+test('essentials cards stay aligned when disclosures open independently', async ({ page }) => {
   const packs = groups.find(group => group.grid === '.pack-grid')!;
   for (const width of [390, 768, 1024, 1440]) {
     await page.setViewportSize({ width, height: 1000 });
