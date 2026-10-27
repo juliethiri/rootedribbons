@@ -36,7 +36,7 @@ export function Navigation() {
     <button ref={menuButton} className="menu-toggle" aria-expanded={open} aria-controls="main-navigation" aria-label={open ? 'Close navigation' : 'Open navigation'} onClick={() => setOpen(!open)}><Icon name={open ? 'x' : 'list'} size={24} /></button>
     <nav ref={nav} id="main-navigation" aria-label="Main navigation" className={open ? 'navigation is-open' : 'navigation'} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget) && event.relatedTarget !== menuButton.current) setOpen(false); }}>
       {navigation.map((item) => <Link key={item.href} href={item.href} aria-current={pathname === item.href || pathname.startsWith(`${item.href}/`) ? 'page' : undefined} onClick={() => setOpen(false)}>{item.label}</Link>)}
-      <ContactButton className="button button-solid nav-contact" onClick={() => setOpen(false)}>Contact us to help</ContactButton>
+      <ContactButton className="button button-solid nav-contact" onClick={() => setOpen(false)}>Lend a hand</ContactButton>
     </nav>
   </>;
 }

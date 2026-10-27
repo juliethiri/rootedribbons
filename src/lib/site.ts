@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const site = {
   name: 'RootedRibbons',
   url: 'https://rootedribbons.com',
-  description: 'Maternal and baby essentials and practical support for families in Nigeria. Help bring care through community pop-ups.',
+  description: 'Maternal and baby essentials and support for families in Nigeria. Help bring care through community support.',
 };
 
 export const navigation = [

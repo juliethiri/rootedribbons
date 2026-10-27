@@ -38,7 +38,7 @@ const illustrations = {
   firstMovements: illustration('baby-first-movements', 'A baby in a soft golden outfit crawls on a woven rug while their mother smiles beside them.', 1600, 1073),
   marketBabywearing: illustration('market-babywearing', 'A woman carries a sleeping baby on her back in a patterned wrap along a sunlit market street.', 1600, 1073),
   maternityClinic: illustration('maternity-clinic', 'Expectant parents wait in a bright maternity clinic while a health worker speaks with a pregnant woman.', 1600, 1073),
-  clinicSupplyHandover: illustration('expectant-mother-clinic', 'A health worker hands a bag of baby supplies to a smiling mother in a colourful patterned dress and headwrap, with other families waiting in the clinic.', 1195, 1600),
+  clinicSupplyHandover: illustration('expectant-mother-clinic', 'A health worker hands a bag of baby essentials to a smiling mother in a colourful patterned dress and headwrap, with other families waiting in the clinic.', 1195, 1600),
   pregnancyVeranda: illustration('pregnancy-veranda', 'An expectant mother in a patterned dress rests her hands on her bump while sitting on a shaded veranda.', 1600, 1073),
   carePackHandover: illustration('care-pack-handover', 'A mother carrying her baby on her back hands a soft care bag to a smiling health worker at a clinic desk.', 1600, 1073),
 };

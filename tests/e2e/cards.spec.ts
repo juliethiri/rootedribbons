@@ -4,12 +4,12 @@ const storyParts = ['.eyebrow', 'h3', '.editorial-card-copy > p:not(.eyebrow)'];
 const groups = [
   { route: '/', grid: '.home-journal .three-grid', card: 'article', parts: storyParts },
   { route: '/our-work', grid: '.pack-grid', card: 'article', parts: ['.category-icon', '.eyebrow', 'h3', '.pack-card-copy > p'] },
-  { route: '/our-work', grid: '.impact-grid', card: 'article', parts: ['.impact-photo', '.eyebrow', 'h3', 'p'] },
+  { route: '/get-involved', grid: '.impact-grid', card: 'article', parts: ['.impact-photo', '.eyebrow', 'h3', 'p'] },
   { route: '/our-why', grid: '.mission-grid', card: 'article', parts: ['.eyebrow', 'h2', ':scope > p:nth-of-type(2)', ':scope > p:nth-of-type(3)'] },
   { route: '/our-why', grid: '.mission-beliefs', card: 'li', parts: ['h3', 'p'] },
   { route: '/our-why', grid: '.why-stats', card: 'article', parts: ['.why-stat-value', '.why-stat-unit', ':scope > p:nth-child(3)', '.source-link'] },
   { route: '/our-why', grid: '.why-care-grid', card: 'article', parts: ['.eyebrow', 'h3', 'p'] },
-  { route: '/our-why', grid: '.sdg-grid', card: 'article', parts: ['.eyebrow', 'h3', '.sdg-goal-body', '.source-link'] },
+  { route: '/our-why', grid: '.sdg-grid', card: 'article', parts: ['.eyebrow', 'h3', 'summary'] },
   { route: '/stories', grid: '.three-grid', card: 'article', parts: storyParts },
   ...['why-the-first-days-matter', 'safer-sleep-and-sids', 'bringing-essentials-closer'].map(slug => ({
     route: `/stories/${slug}`, grid: '.two-grid', card: 'article', parts: storyParts,

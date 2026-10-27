@@ -11,7 +11,7 @@ const sections: ContentSection[] = [
   {
     heading: 'Who we are and what this covers.',
     paragraphs: [
-      'RootedRibbons is an initiative focused on practical essentials and community care for mothers and newborns in Nigeria. This policy explains how we handle personal information connected with this website and enquiries sent to us.',
+      'RootedRibbons is an initiative focused on essentials and community care for mothers and newborns in Nigeria. This policy explains how we handle personal information connected with this website and enquiries sent to us.',
       'The RootedRibbons team is responsible for how information received through our enquiries is used. You can contact us using the button below with questions about this policy or your information.',
     ],
   },
@@ -21,13 +21,13 @@ const sections: ContentSection[] = [
     items: [
       'Website access information: hosting services may process your IP address, browser or device information, requested pages, and the date and time of a request to deliver and protect the site.',
       'Enquiry information: your email address, name if supplied, message, and any attachments you choose to send.',
-      'Details relevant to an offer of help: for example, your general location, availability, skills, organisation, or the supplies you can contribute.',
+      'Details relevant to an offer of help: for example, your general location, availability, skills, organisation, or the essentials you can contribute.',
     ],
   },
   {
     heading: 'How and why we use information.',
     paragraphs: [
-      'We use enquiry information to reply to you, discuss volunteering, supplies or partnerships, follow up on arrangements you have asked about, and keep a relevant record of the conversation. Technical information supports delivery, troubleshooting, and security of the website.',
+      'We use enquiry information to reply to you, discuss volunteering, essentials or partnerships, follow up on arrangements you have asked about, and keep a relevant record of the conversation. Technical information supports delivery, troubleshooting, and security of the website.',
       'Where applicable under the Nigeria Data Protection Act 2023, our lawful basis is our legitimate interest in responding to enquiries, organising the help people offer, and running a secure website, balanced against your rights. If processing is necessary to meet a legal obligation, that obligation is the basis. Where we ask for your consent for a particular use, you can withdraw it without affecting earlier lawful processing.',
       'Browsing this website does not sign you up for marketing. We do not use personal information for automated decisions or profiling.',
     ],

@@ -29,7 +29,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
     'why-the-first-days-matter': {
       eyebrow: 'FROM EVIDENCE TO EVERYDAY CARE',
       title: <>Understand the need.<br /><em>Find a useful role.</em></>,
-      note: 'See the essentials we provide and how local pop-ups bring them closer.',
+      note: 'See the essentials we provide and how local community spaces bring them closer.',
       primary: { href: '/our-work#essentials', label: 'Explore the essentials' },
     },
     'safer-sleep-and-sids': {
@@ -41,8 +41,8 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
     'bringing-essentials-closer': {
       eyebrow: 'OFFER A SPACE',
       title: <>A welcoming room.<br /><em>Essentials close by.</em></>,
-      note: 'Offer a welcoming community space, or introduce a local host for an essentials pop-up.',
-      primary: { contact: true, label: 'Discuss hosting a pop-up' },
+      note: 'Offer a welcoming community space, or introduce a local host for an essentials session.',
+      primary: { contact: true, label: 'Discuss hosting a session' },
     },
   };
   const cta = storyCtas[story.slug];

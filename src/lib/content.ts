@@ -32,7 +32,7 @@ export type Story = {
 
 export const carePacks = [
   { id: 'maternal', number: '01', label: 'Mum matters, too', title: 'Maternal care', tone: 'butter', description: 'Practical comfort and hygiene for a mother recovering after birth, including maternity pads, comfortable underwear, and washing essentials.' },
-  { id: 'sanitation', number: '02', label: 'Clean changes', title: 'Baby hygiene', tone: 'sand', description: 'The changing and washing supplies a new baby needs day to day, including nappies, wipes, and baby soap.' },
+  { id: 'sanitation', number: '02', label: 'Clean changes', title: 'Baby hygiene', tone: 'sand', description: 'The changing and washing essentials a new baby needs day to day, including nappies, wipes, and baby soap.' },
   { id: 'comfort', number: '03', label: 'A little comfort', title: 'Baby clothing', tone: 'sage', description: 'Simple, soft clothing and cloths in a range of sizes, from vests and outfits to towels and burp cloths.' },
   { id: 'guidance', number: '04', label: 'Someone to turn to', title: 'Practical support', tone: 'blush', description: 'Clear information and local connections on feeding, safer sleep, and newborn care.' },
 ] as const;
@@ -40,20 +40,20 @@ export const carePacks = [
 const storyDrafts: Omit<Story, 'readTime'>[] = [
   {
     slug: 'why-the-first-days-matter', title: 'Why the first days matter.', category: 'Research & context',
-    excerpt: 'What Nigeria’s maternal and newborn health figures tell us, and why practical care belongs alongside skilled support.',
+    excerpt: 'What Nigeria’s maternal and newborn health figures tell us, and why care belongs alongside skilled support.',
     reviewedAt: evidenceReviewedAt, image: media.storyBeginning,
     sections: [
       {
         heading: 'The first days are full of ordinary tasks.',
         paragraphs: [
           'A new baby changes the rhythm of a household. Feeding, changing, washing, resting, and learning to recognise a baby’s needs happen while a mother is recovering herself. Those routines need time, useful essentials, and people who can lend a hand. They also sit within a wider picture of maternal and newborn health in Nigeria.',
-          'RootedRibbons begins with a practical question: what would make those first days easier for a family welcoming a new baby? To answer responsibly, we need to understand both the evidence about health and the everyday experience of caring for a new baby. The two belong together, but they are not the same thing.',
+          'RootedRibbons begins with a simple question: what would make those first days easier for a family welcoming a new baby? To answer responsibly, we need to understand both the evidence about health and the everyday experience of caring for a new baby. The two belong together, but they are not the same thing.',
         ],
       },
       {
         heading: 'What the Nigeria figures actually measure.',
         paragraphs: [
-          'The UN maternal mortality estimate published through the World Bank puts Nigeria’s maternal mortality ratio at 993 maternal deaths per 100,000 live births in 2023. A maternal mortality ratio describes deaths related to pregnancy or its management during pregnancy or within 42 days after it ends, excluding accidental or incidental causes. It is not a count of deaths caused by a lack of baby supplies.',
+          'The UN maternal mortality estimate published through the World Bank puts Nigeria’s maternal mortality ratio at 993 maternal deaths per 100,000 live births in 2023. A maternal mortality ratio describes deaths related to pregnancy or its management during pregnancy or within 42 days after it ends, excluding accidental or incidental causes. It is not a count of deaths caused by a lack of baby essentials.',
           'The UN Inter-agency Group for Child Mortality Estimation, also published through the World Bank, estimates Nigeria’s neonatal mortality rate at 39 deaths per 1,000 live births in 2024. Neonatal means the first 28 days of life. This measure includes deaths from different causes during that period; it is not a SIDS rate.',
           'These are national estimates from different years, using different denominators. They should not be added together or read as the experience of every state, community, or family. They show the scale of the need, not what every household faces.',
         ],
@@ -62,7 +62,7 @@ const storyDrafts: Omit<Story, 'readTime'>[] = [
       {
         heading: 'Why the first month needs skilled care.',
         paragraphs: [
-          'WHO identifies premature birth, complications around birth, neonatal infections, and congenital anomalies among the leading causes of newborn deaths globally. These conditions require timely assessment and appropriate care. A baby who is small, unwell, or struggling to feed may need specialist support, not simply more items in a bag.',
+          'WHO identifies premature birth, complications around birth, neonatal infections, and congenital anomalies among the leading causes of newborn deaths globally. These conditions require timely assessment and appropriate care. A baby who is small, unwell, or struggling to feed may need specialist support, not simply more essentials in a bag.',
           'The same WHO guidance describes essential newborn care as including thermal protection, hygienic skin and cord care, feeding support, and assessment for serious health problems. This helps explain why practical care and clinical care must be connected. Clean clothing can support a daily routine; a trained health worker can assess whether a baby is becoming unwell and arrange treatment.',
           'For families, that connection starts before birth. Knowing where to seek care, having a trusted person to ask, and preparing useful essentials are different parts of the same beginning. We keep those connections in view rather than treating a pack as a complete answer.',
         ],
@@ -72,7 +72,7 @@ const storyDrafts: Omit<Story, 'readTime'>[] = [
         heading: 'Mum’s recovery belongs in the picture.',
         paragraphs: [
           'WHO’s postnatal recommendations cover the first six weeks after birth and address the mother’s physical recovery, emotional wellbeing, feeding support, and the baby’s health. The recommendations include continuing contact with health services after the birth itself. A family’s need for care does not end when they leave a maternity facility.',
-          'That is why RootedRibbons keeps mum’s comfort alongside the baby’s needs. Everyday essentials and clear information recognise that recovery has practical demands. A respectful conversation also creates space for a mother to say what she needs, instead of assuming that every household has the same circumstances.',
+          'That is why RootedRibbons keeps mum’s comfort alongside the baby’s needs. Everyday essentials and clear information recognise that recovery has real demands. A respectful conversation also creates space for a mother to say what she needs, instead of assuming that every household has the same circumstances.',
           'Practical support should make rest and questions easier. It should not leave a mother feeling that she must manage everything alone because she has received some essentials.',
         ],
         sources: [researchSources.postnatal], image: media.storySuppliesDetail,
@@ -93,10 +93,10 @@ const storyDrafts: Omit<Story, 'readTime'>[] = [
         ],
       },
       {
-        heading: 'Where everyday essentials can make a practical difference.',
+        heading: 'Where everyday essentials can make a difference.',
         paragraphs: [
-          'A clean nappy, a suitable outfit, or a maternity pad answers a specific everyday need. That is what our essentials work is for: useful items, clear information, and a chance to listen, rather than assume that every mother needs the same bag.',
-          'The mortality figures explain why maternal and newborn wellbeing deserves sustained attention. They do not measure the impact of RootedRibbons, and they cannot establish that essentials distributions reduce deaths. We start with useful supplies and clear information, alongside the skilled services families need.',
+          'A clean nappy, a suitable outfit, or a maternity pad answers a specific everyday need. That is what our essentials work is for: useful essentials, clear information, and a chance to listen, rather than assume that every mother needs the same bag.',
+          'The mortality figures explain why maternal and newborn wellbeing deserves sustained attention. They do not measure the impact of RootedRibbons, and they cannot establish that essentials distributions reduce deaths. We start with useful essentials and clear information, alongside the skilled services families need.',
         ],
       },
     ],
@@ -127,7 +127,7 @@ const storyDrafts: Omit<Story, 'readTime'>[] = [
         heading: 'The core routine: back, firm, flat, and clear.',
         paragraphs: [
           'NIH recommends placing babies on their backs for every nap and night-time sleep, on a firm, flat, level sleep surface in a cot, bassinet, or other infant sleep space that meets applicable safety standards. The mattress should be covered only by a fitted sheet. Side sleeping is not a safer alternative to back sleeping.',
-          'The reason for a clear space is practical: pillows, loose blankets, toys, padded bumpers, and other soft objects can obstruct breathing or create entrapment and strangulation risks. A cot can look bare to an adult and still be a more suitable sleep environment for a baby. Spare clothes and cloths belong outside it, ready for changing and washing rather than stored around a sleeping infant.',
+          'The reason for a clear space is simple: pillows, loose blankets, toys, padded bumpers, and other soft objects can obstruct breathing or create entrapment and strangulation risks. A cot can look bare to an adult and still be a more suitable sleep environment for a baby. Spare clothes and cloths belong outside it, ready for changing and washing rather than stored around a sleeping infant.',
         ],
         items: [
           'Place your baby on their back for every sleep.',
@@ -158,30 +158,30 @@ const storyDrafts: Omit<Story, 'readTime'>[] = [
       {
         heading: 'Why information belongs beside essentials.',
         paragraphs: [
-          'For RootedRibbons, safer-sleep information belongs alongside everyday essentials at community pop-ups. A useful explanation should show the difference between items for washing, changing, and supervised care, and what belongs in a baby’s sleep space. Guidance is more helpful when it is understandable to the people who will actually care for the baby.',
-          'These recommendations reduce risk; they cannot remove every risk or explain an individual family’s loss. Compassion matters as much as clarity. Our role is to share dependable information and encourage questions with health workers, while keeping the focus on practical care rather than product claims or fear.',
+          'For RootedRibbons, safer-sleep information belongs alongside everyday essentials in community settings. A useful explanation should show the difference between items for washing, changing, and supervised care, and what belongs in a baby’s sleep space. Guidance is more helpful when it is understandable to the people who will actually care for the baby.',
+          'These recommendations reduce risk; they cannot remove every risk or explain an individual family’s loss. Compassion matters as much as clarity. Our role is to share dependable information and encourage questions with health workers, while keeping the focus on everyday care rather than product claims or fear.',
         ],
       },
     ],
   },
   {
     slug: 'bringing-essentials-closer', title: 'Bringing essentials closer.', category: 'Community care',
-    excerpt: 'How locally hosted pop-ups connect mothers with useful essentials, a personal welcome, and practical support.',
+    excerpt: 'How local community sessions connect mothers with useful essentials, a personal welcome, and support.',
     reviewedAt: evidenceReviewedAt, image: media.storyCommunity,
     sections: [
       {
         heading: 'A simple idea, shaped around local life.',
         paragraphs: [
-          'A mother needs practical supplies for herself. Another needs the basics for her baby. RootedRibbons begins with those immediate, ordinary needs. We plan locally hosted pop-ups where families can collect essentials, ask questions, and find practical information.',
-          'The idea grew from seeing baby supplies offered through the UK’s Nappy Nook. In Nigeria, we need to shape it with the people and places involved. We begin with a familiar venue, a prepared host, and a useful selection of supplies.',
+          'A mother needs essentials for herself. Another needs the basics for her baby. RootedRibbons begins with those immediate, ordinary needs. We plan local community sessions where families can collect essentials, ask questions, and find clear information.',
+          'The idea grew from seeing baby essentials offered through the UK’s Nappy Nook. In Nigeria, we need to shape it with the people and places involved. We begin with a familiar venue, a prepared host, and a useful selection of essentials.',
         ],
       },
       {
         heading: 'Why local knowledge matters.',
         paragraphs: [
-          'WHO’s maternal health guidance describes barriers that extend beyond medical knowledge, including income, unequal access to services, and how respectfully people are treated. Local people can help explain the practical detail behind those barriers: which spaces are familiar, when people can visit, what languages are used, and whom families trust.',
+          'WHO’s maternal health guidance describes barriers that extend beyond medical knowledge, including income, unequal access to services, and how respectfully people are treated. Local people can help explain the day-to-day detail behind those barriers: which spaces are familiar, when people can visit, what languages are used, and whom families trust.',
           'Listening does not mean assuming that one community representative speaks for everyone. Mothers, caregivers, health workers, and potential hosts may notice different needs. A clinic session fits around an existing visit, while a faith or community venue is familiar to families who do not attend that clinic. Neither automatically reaches everyone.',
-          'For RootedRibbons, this is a reason to ask about travel, timing, language, and who might be missed. Those conversations help determine whether a venue makes practical help easier to reach.',
+          'For RootedRibbons, this is a reason to ask about travel, timing, language, and who might be missed. Those conversations help determine whether a venue makes help easier to reach.',
         ],
         sources: [researchSources.maternalCare],
       },
@@ -189,25 +189,25 @@ const storyDrafts: Omit<Story, 'readTime'>[] = [
         heading: 'Listening is part of the work.',
         paragraphs: [
           'WHO has published guidance on facilitated participatory learning and action cycles with women’s groups for maternal and newborn health. That approach involves groups identifying problems, considering possible responses, taking action, and reviewing what happens. It is structured participation, not simply asking people to attend a meeting or bring donations.',
-          'The useful lesson for us is to ask mothers what they know and solve problems together. That research concerns a defined intervention, rather than essentials pop-ups. It cannot establish the health outcomes of a RootedRibbons session.',
-          'Our immediate purpose is straightforward: ease the pressure of finding useful supplies. Asking what helped, what was missing, and what was difficult to access gives mothers a role in shaping the next session.',
+          'The useful lesson for us is to ask mothers what they know and solve problems together. That research concerns a defined intervention, rather than this kind of essentials session. It cannot establish the health outcomes of a RootedRibbons session.',
+          'Our immediate purpose is straightforward: ease the pressure of finding useful essentials. Asking what helped, what was missing, and what was difficult to access gives mothers a role in shaping the next session.',
         ],
         sources: [storyResearchSources.communityParticipation],
       },
       {
-        heading: 'Useful items, rather than an identical bag.',
+        heading: 'Useful essentials, rather than an identical bag.',
         paragraphs: [
-          'Our starting selection centres on essentials for mothers and babies. A mother’s needs belong beside her baby’s, not as an afterthought. A range of sizes matters, and the selection should respond to local needs and what supplies are available.',
-          'Baby clothes and singlets, maternity pads, and nappies are among the everyday items we have in mind. Checking, sorting, and preparing suitable supplies can help make each gift thoughtful and useful.',
+          'Our starting selection centres on essentials for mothers and babies. A mother’s needs belong beside her baby’s, not as an afterthought. A range of sizes matters, and the selection should respond to local needs and what essentials are available.',
+          'Baby clothes and singlets, maternity pads, and nappies are among the everyday essentials we have in mind. Checking, sorting, and preparing suitable essentials can help make each gift thoughtful and useful.',
         ],
         image: media.storyPacking,
       },
       {
         heading: 'A personal welcome, with dignity.',
         paragraphs: [
-          'A church, mosque, clinic, or community hall could host a session. The aim is practical support, regardless of faith, with a chance to say what they need. Receiving help should not depend on taking part in worship or being willing to appear in a photograph.',
+          'A church, mosque, clinic, or community hall could host a session. The aim is help, regardless of faith, with a chance to say what they need. Receiving help should not depend on taking part in worship or being willing to appear in a photograph.',
           'A respectful welcome means clear information, a chance to ask questions, and privacy. People should not have to share a personal story publicly or appear in photographs to be treated with dignity. Hosts should also know what they can offer and who to contact when a question falls outside their role.',
-          'Connections with health workers can help families find appropriate support. WHO’s postnatal guidance covers both mothers and babies and includes continuing contact with health services. A pop-up can share clear information and local contacts, while clinical assessment and treatment remain with qualified services.',
+          'Connections with health workers can help families find appropriate support. WHO’s postnatal guidance covers both mothers and babies and includes continuing contact with health services. A community session can share clear information and local contacts, while clinical assessment and treatment remain with qualified services.',
         ],
         sources: [researchSources.postnatal],
       },
@@ -215,7 +215,7 @@ const storyDrafts: Omit<Story, 'readTime'>[] = [
         heading: 'Returning with care.',
         paragraphs: [
           'Going back to the same community helps us learn, build trust, and notice what is changing. We plan to return to the same hosts, agree arrangements, and share clear information about each session. One good visit matters, and coming back helps us understand what families need.',
-          'Could you introduce a host, help organise supplies, or offer time locally? Tell us where you are and what you could offer. A conversation about the space, access, and local needs is a good place to start.',
+          'Could you introduce a host, help organise essentials, or offer time locally? Tell us where you are and what you could offer. A conversation about the space, access, and local needs is a good place to start.',
         ],
       },
     ],

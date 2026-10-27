@@ -6,6 +6,7 @@ import { SectionHeading } from '@/components/section-heading';
 import { metadataForPage } from '@/lib/seo';
 import { PageStructuredData } from '@/components/structured-data';
 import { ExternalLink } from '@/components/ui/external-link';
+import { Icon } from '@/components/ui/icon';
 import { whyPhotos } from '@/lib/media';
 
 export const metadata = metadataForPage('why');
@@ -13,12 +14,12 @@ export const metadata = metadataForPage('why');
 export default function WhyAndMission() {
   return <>
     <PageStructuredData page="why" />
-    <PageHero eyebrow="OUR WHY & MISSION" title={<>Every beginning.<br /><em>A circle of care.</em></>} description="A new family should have warmth, everyday essentials, and people to turn to. We want those things to be within reach." image={whyPhotos.hero} variant="split" />
+    <PageHero eyebrow="OUR WHY & MISSION" title={<>Every beginning.<br /><em>A circle of care.</em></>} description="A new family should have warmth, everyday essentials, and people to turn to. We want those things to be within reach, so the first weeks are easier to manage." image={whyPhotos.hero} variant="split" />
 
     <section id="mission" className="section wrap" aria-label="Our mission and vision">
       <div className="mission-grid">
-        <article className="mission-card"><p className="eyebrow">OUR MISSION</p><h2>Put practical care<br />within reach.</h2><p>We gift mothers and families maternal and baby essentials, practical information, and a community safety net around each new family.</p><p>That means maternal and baby essentials at locally hosted pop-ups, shaped around a mother’s needs, remembered alongside her baby’s.</p></article>
-        <article className="mission-card"><p className="eyebrow">OUR VISION</p><h2>A beginning with<br />the basics in place.</h2><p>We want a Nigeria where mothers and newborns can begin life together with dignity, essentials within reach, and people to turn to.</p><p>We also work towards reducing preventable maternal and newborn deaths, alongside the health services and skilled care families need.</p></article>
+        <article className="mission-card"><p className="eyebrow">OUR MISSION</p><h2>Maternal and baby care within reach.</h2><p>We gift families the essentials, clear information, and a community safety net around each new family.</p><p>That means maternal and baby essentials at locally hosted community sessions, shaped around a mother’s needs, remembered alongside her baby’s.</p></article>
+        <article className="mission-card"><p className="eyebrow">OUR VISION</p><h2>Every beginning,<br />with the basics in place.</h2><p>We want a Nigeria where mothers and newborns begin life together with dignity, essentials close at hand, and people to turn to.</p><p>We also want every family to know where to find skilled care and support, close to home.</p></article>
       </div>
       <div className="mission-mosaic" aria-label="Family and community care"><MediaFrame image={whyPhotos.mission} /><MediaFrame image={whyPhotos.vision} /></div>
       <ul className="mission-beliefs">
@@ -28,11 +29,6 @@ export default function WhyAndMission() {
       </ul>
     </section>
 
-    <section className="section wrap pregnancy-feature" aria-labelledby="pregnancy-title">
-      <MediaFrame image={whyPhotos.pregnancy} />
-      <div><p className="eyebrow">BEFORE THE FIRST HELLO</p><h2 id="pregnancy-title">Care begins<br />with mum.</h2><div className="prose"><p>Pregnancy is part of a family’s beginning, too. There are appointments to keep, a bag to pack for the birth, and the first weeks at home to picture.</p><p>Mum matters before the baby arrives, too. We include everyday supplies for her, not just the baby, because preparing for a new arrival should not leave her needs out.</p></div></div>
-    </section>
-
     <OurWhy />
 
     <section id="global-goals" className="section wrap sdg-section" aria-labelledby="sdg-title">
@@ -40,23 +36,35 @@ export default function WhyAndMission() {
       <div className="sdg-grid">
         <article className="sdg-goal sdg-goal-primary">
           <p className="eyebrow">GOAL 3</p><h3>Good Health and Well-being</h3>
-          <div className="sdg-goal-body"><p>Practical essentials and clear information sit alongside the skilled care families need, connecting us to Goal 3’s targets on maternal and newborn deaths.</p></div>
-          <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal3">Explore Goal 3 at the UN</ExternalLink>
+          <details className="sdg-goal-details">
+            <summary>Our connection <Icon name="plus" /></summary>
+            <div className="sdg-goal-body"><p>Practical essentials and clear information sit alongside the skilled care families need, connecting us to Goal 3’s targets on maternal and newborn deaths.</p></div>
+            <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal3">Explore Goal 3 at the UN</ExternalLink>
+          </details>
         </article>
         <article className="sdg-goal">
           <p className="eyebrow">GOAL 1</p><h3>No Poverty</h3>
-          <div className="sdg-goal-body"><p>Maternal and baby essentials are our practical contribution around a new birth, connecting our mission to Goal 1’s focus on poverty.</p></div>
-          <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal1">Explore Goal 1 at the UN</ExternalLink>
+          <details className="sdg-goal-details">
+            <summary>Our connection <Icon name="plus" /></summary>
+            <div className="sdg-goal-body"><p>Maternal and baby essentials are our contribution around a new birth, connecting our mission to Goal 1’s focus on poverty.</p></div>
+            <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal1">Explore Goal 1 at the UN</ExternalLink>
+          </details>
         </article>
         <article className="sdg-goal">
           <p className="eyebrow">GOAL 10</p><h3>Reduced Inequalities</h3>
-          <div className="sdg-goal-body"><p>Everyday essentials should not depend on a family’s circumstances. We welcome families without judgement, which connects us to Goal 10.</p></div>
-          <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal10">Explore Goal 10 at the UN</ExternalLink>
+          <details className="sdg-goal-details">
+            <summary>Our connection <Icon name="plus" /></summary>
+            <div className="sdg-goal-body"><p>Everyday essentials should not depend on a family’s circumstances. We welcome families without judgement, which connects us to Goal 10.</p></div>
+            <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal10">Explore Goal 10 at the UN</ExternalLink>
+          </details>
         </article>
         <article className="sdg-goal">
           <p className="eyebrow">GOAL 17</p><h3>Partnerships for the Goals</h3>
-          <div className="sdg-goal-body"><p>We build care through local relationships with families, health workers, volunteers, and suppliers, reflecting Goal 17’s emphasis on partnership.</p></div>
-          <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal17">Explore Goal 17 at the UN</ExternalLink>
+          <details className="sdg-goal-details">
+            <summary>Our connection <Icon name="plus" /></summary>
+            <div className="sdg-goal-body"><p>We build care through local relationships with families, health workers, volunteers, and suppliers, reflecting Goal 17’s emphasis on partnership.</p></div>
+            <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal17">Explore Goal 17 at the UN</ExternalLink>
+          </details>
         </article>
       </div>
     </section>
@@ -65,11 +73,11 @@ export default function WhyAndMission() {
       <MediaFrame image={whyPhotos.roots} className="origin-image" />
       <div><p className="eyebrow">OUR STORY</p><h2 id="roots-title">It started with a question.</h2><div className="prose">
         <p>RootedRibbons began with a simple belief: no family should have to start without the basics.</p>
-        <p>RootedRibbons began with <ExternalLink href="https://julietedjere.com/">Juliet Edjere</ExternalLink>’s long-held wish to help children grow up with care and belonging. Becoming a mother brought a new perspective on the weeks and months after birth, and on the practical and emotional support mothers and newborns need.</p>
+        <p>RootedRibbons began with <ExternalLink href="https://julietedjere.com/">Juliet Edjere</ExternalLink>’s long-held wish to help children grow up with care and belonging. Becoming a mother brought a new perspective on the weeks and months after birth, and on the day-to-day and emotional support mothers and newborns need.</p>
         <p>This sparked a simple question: how could that kind of help reach more families? That question led to RootedRibbons. RootedRibbons is an invitation to turn that belief into shared care for mum as well as baby, with everyone bringing something useful to the beginning.</p>
       </div></div>
     </section>
 
-    <CallToAction variant="split" image={whyPhotos.closingInvitation} eyebrow="CARE THAT STAYS CLOSE" title={<>Care is something<br /><em>we build together.</em></>} note="Give an hour, a supply, or a local connection. Each one makes the first days a little easier for a family." primary={{ href: '/get-involved', label: 'Find your way to help' }} />
+    <CallToAction variant="split" image={whyPhotos.closingInvitation} eyebrow="CARE THAT STAYS CLOSE" title={<>Care is something<br /><em>we build together.</em></>} note="Give an hour, some essentials, or a local connection. Each one makes the first days a little easier for a family." primary={{ href: '/get-involved', label: 'Find your way to help' }} />
   </>;
 }

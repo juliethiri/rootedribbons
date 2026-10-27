@@ -1,8 +1,17 @@
 @import 'tailwindcss';
 
 :root {
-  --text-display: clamp(42px, 5.5vw, 68px);
-  --text-h2: clamp(32px, 4vw, 52px);
+  --text-display: clamp(34px, 9.5vw, 38px);
+  --text-h2: clamp(27px, 7.3vw, 31px);
+  --text-h3: clamp(22px, 6.2vw, 26px);
+}
+
+@media screen and (min-width: 700px) {
+  :root {
+    --text-display: clamp(42px, 5.5vw, 68px);
+    --text-h2: clamp(32px, 4vw, 52px);
+    --text-h3: 29px;
+  }
 }
 
 .external-link > .icon { display: inline-block; vertical-align: -.2em; margin-inline-start: .3em; }
@@ -30,7 +39,7 @@
   h1 em, h2 em, h3 em { font-style: normal; font-weight: inherit; }
   h1 { font-size: var(--text-display); }
   h2 { font-size: var(--text-h2); }
-  h3 { font-size: 29px; letter-spacing: -.025em; }
+  h3 { font-size: var(--text-h3); letter-spacing: -.025em; }
   em { font-weight: 400; }
   p { text-wrap: pretty; }
   a { color: inherit; text-decoration: none; }
@@ -297,6 +306,10 @@
   .sdg-goal .source-link { display: inline-flex; align-items: center; min-height: 44px; padding-top: 18px; margin-top: auto; font-size: 12px; }
   .sdg-goal-primary { background: var(--color-forest); color: var(--color-ivory); border-color: var(--color-forest); }
   .sdg-goal-primary .source-link { color: inherit; }
+  .sdg-goal-details { margin-top: auto; padding-top: 10px; }
+  .sdg-goal-details > summary { padding: 12px 0; font-weight: 550; color: inherit; }
+  .sdg-goal-details .sdg-goal-body { padding-top: 14px; }
+  .sdg-goal-details .source-link { display: inline-flex; align-items: center; min-height: 44px; padding-top: 14px; }
   .sdg-section + .origin-section { border-top: 1px solid var(--color-line); }
   @media (min-width: 1000px) {
     .sdg-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -466,6 +479,7 @@
   .home-involvement h2 { margin-bottom: 24px; }
   @media (min-width: 700px) {
     .pregnancy-feature { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 5vw, 72px); }
+    .pregnancy-feature-reverse > .photo-frame { order: 2; }
     .mission-mosaic .photo-frame { display: grid; grid-template-rows: 460px auto; align-content: start; }
     .mission-mosaic .photo-frame img { height: 460px; object-fit: contain; }
   }
@@ -479,7 +493,6 @@
 .mission-beliefs > li,
 .why-stat,
 .why-care-grid > article,
-.sdg-goal,
 .impact-grid > article,
 .story-card {
   display: grid;
@@ -503,11 +516,10 @@
 .why-care-grid > article { grid-row: span 3; row-gap: 16px; padding-top: 24px; border-top: 1px solid var(--color-line); }
 .why-care-grid article h3, .why-care-grid article p { margin: 0; }
 .why-care-grid article div p + p { margin-top: 16px; }
-.sdg-goal { grid-row: span 4; }
-.sdg-goal h3, .sdg-goal > p + p { margin: 0; }
+.sdg-goal h3 { margin: 16px 0 0; }
 .sdg-goal-body { font-size: 15px; line-height: 1.9; }
 .sdg-goal-body > p + p { margin-top: 16px; }
-.sdg-goal .source-link { margin: 0; padding: 0; align-self: end; justify-self: start; }
+.sdg-goal .source-link { margin: 0; align-self: end; justify-self: start; }
 .impact-grid > article { grid-row: span 4; row-gap: 24px; border-radius: 16px; }
 .impact-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .impact-grid h3, .impact-grid article > p { min-height: 0; margin: 0; }
@@ -552,6 +564,17 @@
 }
 
 @media screen and (max-width: 699px) {
+  h1 { line-height: 1.08; letter-spacing: -.035em; }
+  h2 { line-height: 1.14; letter-spacing: -.03em; }
+  h3 { letter-spacing: -.02em; }
+  .home-hero h1 { letter-spacing: -.04em; }
+  .pack-card h3,
+  .editorial-card h3,
+  .why-care-grid h3,
+  .sdg-goal h3,
+  .mission-beliefs h3 { font-size: 24px; }
+  .why-response h3 { font-size: 25px; }
+  .impact-grid h3 { font-size: 28px; }
   .hero-stage > .hero-documentary { bottom: auto; height: 500px; }
   .hero-stage > .hero-documentary img { object-position: var(--hero-focus, 73% 35%); }
   .hero-stage::after { background: linear-gradient(0deg, #152b23 0, #152b23 calc(100% - 465px), rgb(21 43 35 / .7) calc(100% - 380px), transparent calc(100% - 250px)); }
