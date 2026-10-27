@@ -14,7 +14,7 @@ export function CarePacks() {
     <SectionHeading eyebrow="ROOTEDRIBBONS CARE PACKS" title={<>The basics, <em>for the first weeks.</em></>} />
     <div className="pack-grid">{carePacks.map(pack => <article className="pack-card" key={pack.id}>
       <div className="pack-category"><span className={`category-icon tone-${pack.tone}`}><Icon name={packIcons[pack.id]} /></span><span className="eyebrow">{pack.number} / {pack.label}</span></div>
-      <div className="pack-card-copy"><h3>{pack.title}</h3><p>{pack.description}</p><details><summary>Starting list <Icon name="plus" /></summary><ul>{pack.items.map(item => <li key={item}>{item}</li>)}</ul></details></div>
+      <div className="pack-card-copy"><h3>{pack.title}</h3><p>{pack.description}</p></div>
     </article>)}</div>
   </div></section>;
 }

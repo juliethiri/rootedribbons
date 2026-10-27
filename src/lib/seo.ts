@@ -27,7 +27,7 @@ export const siteSchema = {
     {
       '@type': 'Organization', '@id': organizationId,
       name: site.name, url: site.url, description: site.description,
-      slogan: 'A little care. A better beginning.',
+      slogan: 'Nurturing first steps.',
       logo: { '@type': 'ImageObject', url: absoluteUrl('/brand/rooted-ribbons-green.png') },
       areaServed: { '@type': 'Country', name: 'Nigeria' },
       knowsAbout: ['Maternal health', 'Newborn care', 'Baby essentials', 'Community support in Nigeria'],

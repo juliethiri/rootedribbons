@@ -31,10 +31,10 @@ export type Story = {
 };
 
 export const carePacks = [
-  { id: 'maternal', number: '01', label: 'Mum matters, too', title: 'Maternal care', tone: 'butter', description: 'Everyday hygiene and comfort for a mother recovering after birth.', items: ['Maternity sanitary pads', 'Cotton underwear in a range of sizes', 'Ankara wrapper', 'Bathing soap', 'Laundry detergent'] },
-  { id: 'sanitation', number: '02', label: 'Clean changes', title: 'Baby hygiene', tone: 'sand', description: 'Changing and washing supplies for everyday family life.', items: ['Nappies (diapers) in a range of sizes', 'Baby wipes', 'Baby soap'] },
-  { id: 'comfort', number: '03', label: 'A little comfort', title: 'Baby clothing', tone: 'sage', description: 'Simple clothes and cloths in sizes a baby can use.', items: ['Baby vests or singlets', 'Simple baby outfits in a range of sizes', 'Baby towels', 'Burp cloths'] },
-  { id: 'guidance', number: '04', label: 'Someone to turn to', title: 'Practical support', tone: 'blush', description: 'Clear information and local connections for questions about caring for a new baby.', items: ['Visual breastfeeding information', 'Safer-sleep guidance', 'Cord-care information agreed with health workers', 'Connections to local maternal and newborn services'] },
+  { id: 'maternal', number: '01', label: 'Mum matters, too', title: 'Maternal care', tone: 'butter', description: 'Practical comfort and hygiene for a mother recovering after birth, including maternity pads, comfortable underwear, and washing essentials.' },
+  { id: 'sanitation', number: '02', label: 'Clean changes', title: 'Baby hygiene', tone: 'sand', description: 'The changing and washing supplies a new baby needs day to day, including nappies, wipes, and baby soap.' },
+  { id: 'comfort', number: '03', label: 'A little comfort', title: 'Baby clothing', tone: 'sage', description: 'Simple, soft clothing and cloths in a range of sizes, from vests and outfits to towels and burp cloths.' },
+  { id: 'guidance', number: '04', label: 'Someone to turn to', title: 'Practical support', tone: 'blush', description: 'Clear information and local connections on feeding, safer sleep, and newborn care.' },
 ] as const;
 
 const storyDrafts: Omit<Story, 'readTime'>[] = [
@@ -172,7 +172,7 @@ const storyDrafts: Omit<Story, 'readTime'>[] = [
       {
         heading: 'A simple idea, shaped around local life.',
         paragraphs: [
-          'A mother needs practical supplies for herself. Another needs the basics for her baby. RootedRibbons begins with those immediate, ordinary needs. Our locally hosted pop-ups are sessions where families can collect essentials, ask questions, and find practical information.',
+          'A mother needs practical supplies for herself. Another needs the basics for her baby. RootedRibbons begins with those immediate, ordinary needs. We plan locally hosted pop-ups where families can collect essentials, ask questions, and find practical information.',
           'The idea grew from seeing baby supplies offered through the UK’s Nappy Nook. In Nigeria, we need to shape it with the people and places involved. We begin with a familiar venue, a prepared host, and a useful selection of supplies.',
         ],
       },
@@ -198,7 +198,7 @@ const storyDrafts: Omit<Story, 'readTime'>[] = [
         heading: 'Useful items, rather than an identical bag.',
         paragraphs: [
           'Our starting selection centres on essentials for mothers and babies. A mother’s needs belong beside her baby’s, not as an afterthought. A range of sizes matters, and the selection should respond to local needs and what supplies are available.',
-          'Donors can help by checking requested items with the team before sending them. Sealed hygiene products and clean, good-condition items are more useful than an unsorted assortment. Checking, sorting, and preparing supplies all help, even if you cannot attend a pop-up.',
+          'Baby clothes and singlets, maternity pads, and nappies are among the everyday items we have in mind. Checking, sorting, and preparing suitable supplies can help make each gift thoughtful and useful.',
         ],
         image: media.storyPacking,
       },

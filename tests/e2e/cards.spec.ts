@@ -3,7 +3,7 @@ import { test, expect, type Page } from '@playwright/test';
 const storyParts = ['.eyebrow', 'h3', '.editorial-card-copy > p:not(.eyebrow)'];
 const groups = [
   { route: '/', grid: '.home-journal .three-grid', card: 'article', parts: storyParts },
-  { route: '/our-work', grid: '.pack-grid', card: 'article', parts: ['.category-icon', '.eyebrow', 'h3', '.pack-card-copy > p', 'summary'] },
+  { route: '/our-work', grid: '.pack-grid', card: 'article', parts: ['.category-icon', '.eyebrow', 'h3', '.pack-card-copy > p'] },
   { route: '/our-work', grid: '.impact-grid', card: 'article', parts: ['.impact-photo', '.eyebrow', 'h3', 'p'] },
   { route: '/our-why', grid: '.mission-grid', card: 'article', parts: ['.eyebrow', 'h2', ':scope > p:nth-of-type(2)', ':scope > p:nth-of-type(3)'] },
   { route: '/our-why', grid: '.mission-beliefs', card: 'li', parts: ['h3', 'p'] },
@@ -87,19 +87,4 @@ test('story cards have one link and work across the card by pointer and keyboard
   await page.locator('.story-card').first().getByRole('link').focus();
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(destination!);
-});
-
-test('essentials cards stay aligned when disclosures open independently', async ({ page }) => {
-  const packs = groups.find(group => group.grid === '.pack-grid')!;
-  for (const width of [390, 768, 1024, 1440]) {
-    await page.setViewportSize({ width, height: 1000 });
-    await page.goto('/our-work');
-    await page.evaluate(() => document.fonts.ready);
-    for (const summary of await page.locator('.pack-card summary').all()) {
-      await summary.click();
-      await expectAligned(page, packs);
-    }
-    await page.locator('.pack-card summary').first().click();
-    await expectAligned(page, packs);
-  }
 });

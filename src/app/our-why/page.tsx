@@ -17,7 +17,7 @@ export default function WhyAndMission() {
 
     <section id="mission" className="section wrap" aria-label="Our mission and vision">
       <div className="mission-grid">
-        <article className="mission-card"><p className="eyebrow">OUR MISSION</p><h2>Put practical care<br />within reach.</h2><p>We hand mothers and families maternal and baby essentials, practical information, and a community safety net around each new family.</p><p>That means maternal and baby essentials at locally hosted pop-ups, shaped around a mother’s needs, remembered alongside her baby’s.</p></article>
+        <article className="mission-card"><p className="eyebrow">OUR MISSION</p><h2>Put practical care<br />within reach.</h2><p>We gift mothers and families maternal and baby essentials, practical information, and a community safety net around each new family.</p><p>That means maternal and baby essentials at locally hosted pop-ups, shaped around a mother’s needs, remembered alongside her baby’s.</p></article>
         <article className="mission-card"><p className="eyebrow">OUR VISION</p><h2>A beginning with<br />the basics in place.</h2><p>We want a Nigeria where mothers and newborns can begin life together with dignity, essentials within reach, and people to turn to.</p><p>We also work towards reducing preventable maternal and newborn deaths, alongside the health services and skilled care families need.</p></article>
       </div>
       <div className="mission-mosaic" aria-label="Family and community care"><MediaFrame image={whyPhotos.mission} /><MediaFrame image={whyPhotos.vision} /></div>
@@ -63,7 +63,7 @@ export default function WhyAndMission() {
 
     <section id="roots" className="section wrap origin-section" aria-labelledby="roots-title">
       <MediaFrame image={whyPhotos.roots} className="origin-image" />
-      <div><p className="eyebrow">THE ROOTS OF THE IDEA</p><h2 id="roots-title">It started with<br />a question.</h2><div className="prose">
+      <div><p className="eyebrow">OUR STORY</p><h2 id="roots-title">It started with a question.</h2><div className="prose">
         <p>RootedRibbons began with a simple belief: no family should have to start without the basics.</p>
         <p>RootedRibbons began with <ExternalLink href="https://julietedjere.com/">Juliet Edjere</ExternalLink>’s long-held wish to help children grow up with care and belonging. Becoming a mother brought a new perspective on the weeks and months after birth, and on the practical and emotional support mothers and newborns need.</p>
         <p>This sparked a simple question: how could that kind of help reach more families? That question led to RootedRibbons. RootedRibbons is an invitation to turn that belief into shared care for mum as well as baby, with everyone bringing something useful to the beginning.</p>

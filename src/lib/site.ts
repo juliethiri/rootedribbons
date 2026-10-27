@@ -8,7 +8,7 @@ export const site = {
 
 export const navigation = [
   { href: '/our-why', label: 'Our why' },
-  { href: '/our-work', label: 'Our work' },
+  { href: '/our-work', label: 'What we do' },
   { href: '/get-involved', label: 'Get involved' },
   { href: '/stories', label: 'Stories & updates' },
 ];
