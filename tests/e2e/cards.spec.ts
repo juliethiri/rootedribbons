@@ -9,7 +9,7 @@ const groups = [
   { route: '/our-why', grid: '.mission-beliefs', card: 'li', parts: ['h3', 'p'] },
   { route: '/our-why', grid: '.why-stats', card: 'article', parts: ['.why-stat-value', '.why-stat-unit', ':scope > p:nth-child(3)', '.source-link'] },
   { route: '/our-why', grid: '.why-care-grid', card: 'article', parts: ['.eyebrow', 'h3', 'p'] },
-  { route: '/our-why', grid: '.sdg-grid', card: 'article', parts: ['.eyebrow', 'h3', 'summary'] },
+  { route: '/our-why', grid: '.sdg-grid', card: 'details', parts: ['.eyebrow', 'h3', '.icon'] },
   { route: '/stories', grid: '.three-grid', card: 'article', parts: storyParts },
   ...['why-the-first-days-matter', 'safer-sleep-and-sids', 'bringing-essentials-closer'].map(slug => ({
     route: `/stories/${slug}`, grid: '.two-grid', card: 'article', parts: storyParts,

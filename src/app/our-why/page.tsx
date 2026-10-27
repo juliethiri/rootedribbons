@@ -1,6 +1,6 @@
 import { PageHero } from '@/components/page-hero';
 import { MediaFrame } from '@/components/media-frame';
-import { OurWhy } from '@/components/our-why';
+import { OurWhy, ResearchSources } from '@/components/our-why';
 import { CallToAction } from '@/components/call-to-action';
 import { SectionHeading } from '@/components/section-heading';
 import { metadataForPage } from '@/lib/seo';
@@ -34,38 +34,26 @@ export default function WhyAndMission() {
     <section id="global-goals" className="section wrap sdg-section" aria-labelledby="sdg-title">
       <SectionHeading eyebrow="LOCAL CARE. SHARED GOALS." title="Connected to a wider goal." id="sdg-title">Our mission connects to the UN Sustainable Development Goals (SDGs), with mothers and newborns at the centre.</SectionHeading>
       <div className="sdg-grid">
-        <article className="sdg-goal sdg-goal-primary">
-          <p className="eyebrow">GOAL 3</p><h3>Good Health and Well-being</h3>
-          <details className="sdg-goal-details">
-            <summary>Our connection <Icon name="plus" /></summary>
-            <div className="sdg-goal-body"><p>Practical essentials and clear information sit alongside the skilled care families need, connecting us to Goal 3’s targets on maternal and newborn deaths.</p></div>
-            <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal3">Explore Goal 3 at the UN</ExternalLink>
-          </details>
-        </article>
-        <article className="sdg-goal">
-          <p className="eyebrow">GOAL 1</p><h3>No Poverty</h3>
-          <details className="sdg-goal-details">
-            <summary>Our connection <Icon name="plus" /></summary>
-            <div className="sdg-goal-body"><p>Maternal and baby essentials are our contribution around a new birth, connecting our mission to Goal 1’s focus on poverty.</p></div>
-            <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal1">Explore Goal 1 at the UN</ExternalLink>
-          </details>
-        </article>
-        <article className="sdg-goal">
-          <p className="eyebrow">GOAL 10</p><h3>Reduced Inequalities</h3>
-          <details className="sdg-goal-details">
-            <summary>Our connection <Icon name="plus" /></summary>
-            <div className="sdg-goal-body"><p>Everyday essentials should not depend on a family’s circumstances. We welcome families without judgement, which connects us to Goal 10.</p></div>
-            <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal10">Explore Goal 10 at the UN</ExternalLink>
-          </details>
-        </article>
-        <article className="sdg-goal">
-          <p className="eyebrow">GOAL 17</p><h3>Partnerships for the Goals</h3>
-          <details className="sdg-goal-details">
-            <summary>Our connection <Icon name="plus" /></summary>
-            <div className="sdg-goal-body"><p>We build care through local relationships with families, health workers, volunteers, and suppliers, reflecting Goal 17’s emphasis on partnership.</p></div>
-            <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal17">Explore Goal 17 at the UN</ExternalLink>
-          </details>
-        </article>
+        <details className="sdg-goal">
+          <summary><span className="sdg-goal-heading"><span className="eyebrow">GOAL 3</span><h3>Good Health and Well-being</h3></span><Icon name="plus" /></summary>
+          <div className="sdg-goal-body"><p>Practical essentials and clear information sit alongside the skilled care families need, connecting us to Goal 3’s targets on maternal and newborn deaths.</p></div>
+          <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal3">Explore Goal 3 at the UN</ExternalLink>
+        </details>
+        <details className="sdg-goal">
+          <summary><span className="sdg-goal-heading"><span className="eyebrow">GOAL 1</span><h3>No Poverty</h3></span><Icon name="plus" /></summary>
+          <div className="sdg-goal-body"><p>Maternal and baby essentials are our contribution around a new birth, connecting our mission to Goal 1’s focus on poverty.</p></div>
+          <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal1">Explore Goal 1 at the UN</ExternalLink>
+        </details>
+        <details className="sdg-goal">
+          <summary><span className="sdg-goal-heading"><span className="eyebrow">GOAL 10</span><h3>Reduced Inequalities</h3></span><Icon name="plus" /></summary>
+          <div className="sdg-goal-body"><p>Everyday essentials should not depend on a family’s circumstances. We welcome families without judgement, which connects us to Goal 10.</p></div>
+          <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal10">Explore Goal 10 at the UN</ExternalLink>
+        </details>
+        <details className="sdg-goal">
+          <summary><span className="sdg-goal-heading"><span className="eyebrow">GOAL 17</span><h3>Partnerships for the Goals</h3></span><Icon name="plus" /></summary>
+          <div className="sdg-goal-body"><p>We build care through local relationships with families, health workers, volunteers, and suppliers, reflecting Goal 17’s emphasis on partnership.</p></div>
+          <ExternalLink className="source-link" href="https://sdgs.un.org/goals/goal17">Explore Goal 17 at the UN</ExternalLink>
+        </details>
       </div>
     </section>
 
@@ -79,5 +67,6 @@ export default function WhyAndMission() {
     </section>
 
     <CallToAction variant="split" image={whyPhotos.closingInvitation} eyebrow="CARE THAT STAYS CLOSE" title={<>Care is something<br /><em>we build together.</em></>} note="Give an hour, some essentials, or a local connection. Each one makes the first days a little easier for a family." primary={{ href: '/get-involved', label: 'Find your way to help' }} />
+    <ResearchSources />
   </>;
 }

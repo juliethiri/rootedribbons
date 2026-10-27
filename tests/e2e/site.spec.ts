@@ -119,10 +119,11 @@ test('our why gives dated national estimates, maternal support context, and prim
   await expect(why).toContainText('physical recovery');
   await expect(why).toContainText('mental health');
   await expect(why).toContainText('skilled maternity and newborn care');
-  await why.locator('.research-sources summary').click();
-  await expect(why.locator('.research-source-body li')).toHaveCount(8);
-  await expect(why.getByRole('link', { name: 'Nigeria: maternal mortality ratio, modelled estimate' })).toHaveAttribute('href', 'https://data.worldbank.org/indicator/SH.STA.MMRT?locations=NG');
-  await expect(why.locator('time')).toHaveAttribute('datetime', '2026-10-24');
+  const sources = page.locator('.research-section');
+  await sources.locator('.research-sources summary').click();
+  await expect(sources.locator('.research-source-body li')).toHaveCount(8);
+  await expect(sources.getByRole('link', { name: 'Nigeria: maternal mortality ratio, modelled estimate' })).toHaveAttribute('href', 'https://data.worldbank.org/indicator/SH.STA.MMRT?locations=NG');
+  await expect(sources.locator('time')).toHaveAttribute('datetime', '2026-10-24');
 });
 
 test('safer-sleep guidance is sourced and available alongside practical care information', async ({ page }) => {
@@ -309,6 +310,12 @@ test('Our why centres warm baby and Nigerian family illustrations', async ({ pag
     await expect(primaryGoal.locator('.sdg-goal-body')).toBeVisible();
     await expect(page.locator('.closing img')).toHaveCount(1);
     await expect(page.locator('.closing img')).toHaveAttribute('alt', 'A baby in a soft golden outfit crawls on a woven rug while their mother smiles beside them.');
+    await expect(page.locator('.research-section')).toContainText('Read the research & sources');
+    expect(await page.evaluate(() => {
+      const closing = document.querySelector('.closing');
+      const research = document.querySelector('.research-section');
+      return !!closing && !!research && !!(closing.compareDocumentPosition(research) & Node.DOCUMENT_POSITION_FOLLOWING);
+    })).toBe(true);
     await expect(page.locator('.why-care-grid img')).toHaveCount(0);
     await expect(page.locator('main')).not.toContainText(/Ethiopia|Malawi|Kenya|Philippines/);
     for (const photograph of await photographs.filter({ has: page.locator('figcaption') }).all()) {

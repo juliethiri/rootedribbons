@@ -26,6 +26,11 @@ export function OurWhy() {
       <article><span className="eyebrow">EMOTIONAL WELLBEING</span><h3>No one should feel forgotten.</h3><p>WHO recognises low social support and extreme stress among the factors that can increase the risk of maternal mental health difficulties. Listening without judgement, offering practical help, and making space to seek professional support are part of caring for a family. <SourceLink source="mentalHealth">Maternal mental health.</SourceLink></p></article>
     </div>
     <div className="why-response"><div><p className="eyebrow">WHERE ROOTEDRIBBONS FITS</p><h3>Practical care, alongside health services.</h3></div><div><p>We focus on maternal and baby essentials, local community sessions, and connections to local services. This sits alongside skilled maternity and newborn care, while health workers provide clinical assessment and treatment.</p></div></div>
-    <details className="research-sources"><summary>Read the research & sources <Icon name="plus" /></summary><div className="research-source-body"><p>Evidence reviewed <time dateTime={evidenceReviewedAt}>24 October 2026</time>. National mortality estimates can be revised as new evidence becomes available.</p><ol>{Object.entries(researchSources).map(([id, source]) => <li key={id}><ExternalLink href={source.url}>{source.title}</ExternalLink><span>{source.publisher}</span><p>{source.detail}</p></li>)}</ol></div></details>
   </div></section>;
+}
+
+export function ResearchSources() {
+  return <section className="research-section wrap" aria-label="Research and sources">
+    <details className="research-sources"><summary>Read the research & sources <Icon name="plus" /></summary><div className="research-source-body"><p>Evidence reviewed <time dateTime={evidenceReviewedAt}>24 October 2026</time>. National mortality estimates can be revised as new evidence becomes available.</p><ol>{Object.entries(researchSources).map(([id, source]) => <li key={id}><ExternalLink href={source.url}>{source.title}</ExternalLink><span>{source.publisher}</span><p>{source.detail}</p></li>)}</ol></div></details>
+  </section>;
 }
