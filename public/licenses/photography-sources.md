@@ -72,14 +72,14 @@ proportional resizing, and JPEG encoding applied, with no retouching.
 
 ## Existing illustration recovery
 
-`Gemini_Generated_Image_8771pq8771pq8771.jpeg` is displayed once as
+`nigeria-newborn-under-mosquito-net-original.jpg` is displayed once as
 `nigeria-newborn-at-home-illustration.jpg` in Our why's mission section.
 The pop-up-net scene accompanies the mission, not the
 safer-sleep instructions.
 
-`Gemini_Generated_Image_rx18chrx18chrx18.jpeg` appears as
+`nigeria-mother-beside-cot-original.jpg` appears as
 `nigeria-mother-beside-cot-illustration.jpg` in Home's care feature.
-`Gemini_Generated_Image_zd6gs8zd6gs8zd6g.jpeg` appears as
+`nigeria-newborn-in-cot-original.jpg` appears as
 `nigeria-newborn-in-cot-illustration.jpg` as the safer-sleep article hero.
 These images retain their full compositions,
 proportionally resized from 2400 × 1792 to 1600 × 1195 and JPEG-optimised.
@@ -87,7 +87,7 @@ They do not establish product safety certification or depict documented
 RootedRibbons families. Source hashes and processing are recorded in
 `illustrations.json`.
 
-`Gemini_Generated_Image_e3v8pbe3v8pbe3v8.jpeg` is displayed only as a 550 × 510
+`nigeria-newborn-cot-with-supplies-original.jpg` is displayed only as a 550 × 510
 supplies-table crop in “Why the first days matter”, optimised as
 `nigeria-everyday-supplies-detail-illustration.jpg`. The infant, cot, loose bedding,
 and netting are excluded so the original sleep setup is not presented as an

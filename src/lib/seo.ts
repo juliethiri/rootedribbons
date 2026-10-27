@@ -4,8 +4,8 @@ import { pageMetadata, site } from '@/lib/site';
 export const seoPages = {
   home: { path: '/', title: 'Maternal & Baby Essentials in Nigeria', description: 'Maternal and baby essentials and practical support for families in Nigeria. Help RootedRibbons bring care through community pop-ups.' },
   why: { path: '/our-why', title: 'Our Mission & Maternal Care in Nigeria', description: 'Discover the mission behind RootedRibbons, the need for maternal and newborn support in Nigeria, and why practical essentials and community care matter.' },
-  work: { path: '/our-work', title: 'Everyday Essentials & Community Pop-ups', description: 'Explore RootedRibbons’ approach: maternal and baby essentials and practical information, shared through locally hosted pop-ups in Nigeria.' },
-  involved: { path: '/get-involved', title: 'Volunteer, Share Supplies & Host a Pop-up', description: 'Help mothers and babies in Nigeria. Volunteer, contribute maternal and baby essentials, connect local support, or offer a space for a community pop-up.' },
+  work: { path: '/our-work', title: 'Baby Essentials & Community Pop-ups in Nigeria', description: 'Explore RootedRibbons’ approach: maternal and baby essentials and practical information, shared through locally hosted pop-ups in Nigeria.' },
+  involved: { path: '/get-involved', title: 'Volunteer, Donate & Host a Pop-up in Nigeria', description: 'Help mothers and babies in Nigeria. Volunteer, contribute maternal and baby essentials, connect local support, or offer a space for a community pop-up.' },
   stories: { path: '/stories', title: 'Research, Safer Sleep & Community Care', description: 'Explore the evidence behind maternal and newborn care in Nigeria, practical guidance on safer sleep and SIDS, and the thinking behind community pop-ups.' },
   privacy: { path: '/privacy', title: 'Privacy Policy', description: 'Read how RootedRibbons uses and retains website and enquiry information, works with service providers, and handles privacy rights and requests.' },
 } as const;
@@ -27,12 +27,15 @@ export const siteSchema = {
     {
       '@type': 'Organization', '@id': organizationId,
       name: site.name, url: site.url, description: site.description,
+      slogan: 'A little care. A better beginning.',
       logo: { '@type': 'ImageObject', url: absoluteUrl('/brand/rooted-ribbons-green.png') },
       areaServed: { '@type': 'Country', name: 'Nigeria' },
+      knowsAbout: ['Maternal health', 'Newborn care', 'Baby essentials', 'Community support in Nigeria'],
     },
     {
       '@type': 'WebSite', '@id': websiteId, url: site.url,
-      name: site.name, inLanguage: 'en-NG', publisher: { '@id': organizationId },
+      name: site.name, description: site.description,
+      inLanguage: 'en-NG', publisher: { '@id': organizationId },
     },
   ],
 };

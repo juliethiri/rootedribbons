@@ -26,5 +26,5 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: '#203e35', colorScheme: 'light' };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" data-scroll-behavior="smooth" className={`${manrope.variable} ${literata.variable}`}><body><StructuredData data={siteSchema} /><ContactProvider><a className="skip-link" href="#main">Skip to content</a><Header /><main id="main" tabIndex={-1}>{children}</main><Footer /></ContactProvider></body></html>;
+  return <html lang="en-NG" data-scroll-behavior="smooth" className={`${manrope.variable} ${literata.variable}`}><body><StructuredData data={siteSchema} /><ContactProvider><a className="skip-link" href="#main">Skip to content</a><Header /><main id="main" tabIndex={-1}>{children}</main><Footer /></ContactProvider></body></html>;
 }
