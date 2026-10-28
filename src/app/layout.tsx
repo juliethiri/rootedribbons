@@ -13,14 +13,14 @@ const literata = Literata({ subsets: ['latin'], variable: '--font-literata', dis
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: 'RootedRibbons | Maternal and baby essentials in Nigeria', template: '%s | RootedRibbons' },
+  title: { default: 'RootedRibbons | Maternal and baby essentials across the country', template: '%s | RootedRibbons' },
   description: site.description,
   applicationName: site.name,
   icons: {
     icon: [{ url: '/brand/favicon.svg', type: 'image/svg+xml', sizes: 'any' }, { url: '/brand/favicon-32.png', type: 'image/png', sizes: '32x32' }],
     apple: [{ url: '/brand/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
   },
-  openGraph: { siteName: site.name, locale: 'en_NG', type: 'website', title: 'RootedRibbons | Maternal and baby essentials in Nigeria', description: site.description },
+  openGraph: { siteName: site.name, locale: 'en_NG', type: 'website', title: 'RootedRibbons | Maternal and baby essentials across the country', description: site.description },
   twitter: { card: 'summary_large_image' },
 };
 export const viewport: Viewport = { themeColor: '#203e35', colorScheme: 'light' };

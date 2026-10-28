@@ -29,7 +29,7 @@ export default function GetInvolved() {
     <section id="impact" className="section wrap impact-section border-top">
       <SectionHeading eyebrow="HOW YOUR HELP IS GIVEN" title={<>Care with <em>dignity at its heart.</em></>}>The essentials matter. So does the way a family receives them.</SectionHeading>
       <div className="three-grid impact-grid">
-        <article><MediaFrame image={media.workFreeCare} className="impact-photo" /><span className="eyebrow">A GIFT</span><h3>With respect.</h3><p>Maternal and baby essentials for families in Nigeria, made possible by supporters.</p></article>
+        <article><MediaFrame image={media.workFreeCare} className="impact-photo" /><span className="eyebrow">A GIFT</span><h3>With respect.</h3><p>Maternal and baby essentials for families across the country, made possible by supporters.</p></article>
         <article><MediaFrame image={media.workThoughtfulCare} className="impact-photo" /><span className="eyebrow">THOUGHTFULLY CHOSEN</span><h3>Chosen with care.</h3><p>Everyday essentials for a mother’s comfort and her baby’s needs.</p></article>
         <article><MediaFrame image={media.workCommunity} className="impact-photo" /><span className="eyebrow">ROOTED LOCALLY</span><h3>Community first</h3><p>Local community, familiar rooms, and essentials close to home.</p></article>
       </div>

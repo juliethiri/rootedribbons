@@ -173,7 +173,7 @@ const storyDrafts: Omit<Story, 'readTime'>[] = [
         heading: 'A simple idea, shaped around local life.',
         paragraphs: [
           'A mother needs essentials for herself. Another needs the basics for her baby. RootedRibbons begins with those immediate, ordinary needs. We plan local community sessions where families can collect essentials, ask questions, and find clear information.',
-          'The idea grew from seeing baby essentials offered through the UK’s Nappy Nook. In Nigeria, we need to shape it with the people and places involved. We begin with a familiar venue, a prepared host, and a useful selection of essentials.',
+          'The idea grew from seeing baby essentials offered through the UK’s Nappy Nook. Across the country, we need to shape it with the people and places involved. We begin with a familiar venue, a prepared host, and a useful selection of essentials.',
         ],
       },
       {

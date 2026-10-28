@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const site = {
   name: 'RootedRibbons',
   url: 'https://rootedribbons.com',
-  description: 'Maternal and baby essentials and support for families in Nigeria. Help bring care through community support.',
+  description: 'Maternal and baby essentials and support for families across the country. Help bring care through community support.',
 };
 
 export const navigation = [
@@ -22,8 +22,8 @@ export function pageMetadata(title: string, description: string, path: string): 
     openGraph: {
       title: fullTitle, description, url: path, type: 'website',
       siteName: site.name, locale: 'en_NG',
-      images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'RootedRibbons: A little care. A better beginning. Everyday essentials for mothers and newborns in Nigeria.' }],
+      images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'RootedRibbons: A little care. A better beginning. Everyday essentials for mothers and newborns across the country.' }],
     },
-    twitter: { card: 'summary_large_image', title: fullTitle, description, images: [{ url: '/opengraph-image', alt: 'RootedRibbons: A little care. A better beginning. Everyday essentials for mothers and newborns in Nigeria.' }] },
+    twitter: { card: 'summary_large_image', title: fullTitle, description, images: [{ url: '/opengraph-image', alt: 'RootedRibbons: A little care. A better beginning. Everyday essentials for mothers and newborns across the country.' }] },
   };
 }

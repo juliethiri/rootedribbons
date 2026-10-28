@@ -2,10 +2,10 @@ import type { Story } from '@/lib/content';
 import { pageMetadata, site } from '@/lib/site';
 
 export const seoPages = {
-  home: { path: '/', title: 'Maternal & Baby Essentials in Nigeria', description: 'Maternal and baby essentials and support for families in Nigeria. Help RootedRibbons bring care through community support.' },
-  why: { path: '/our-why', title: 'Our Mission & Maternal Care in Nigeria', description: 'Discover the mission behind RootedRibbons, the need for maternal and newborn support in Nigeria, and why essentials and community care matter.' },
-  work: { path: '/our-work', title: 'Baby Essentials & Community Care in Nigeria', description: 'Explore RootedRibbons’ approach: maternal and baby essentials and clear information, shared in familiar community spaces in Nigeria.' },
-  involved: { path: '/get-involved', title: 'Volunteer, Donate & Support Families in Nigeria', description: 'Help mothers and babies in Nigeria. Volunteer, contribute maternal and baby essentials, connect local support, or offer a welcoming community space.' },
+  home: { path: '/', title: 'Maternal & Baby Essentials Across the Country', description: 'Maternal and baby essentials and support for families across the country. Help RootedRibbons bring care through community support.' },
+  why: { path: '/our-why', title: 'Our Mission & Maternal Care Across the Country', description: 'Discover the mission behind RootedRibbons, the need for maternal and newborn support across the country, and why essentials and community care matter.' },
+  work: { path: '/our-work', title: 'Baby Essentials & Community Care Across the Country', description: 'Explore RootedRibbons’ approach: maternal and baby essentials and clear information, shared in familiar community spaces across the country.' },
+  involved: { path: '/get-involved', title: 'Volunteer, Donate & Support Families Across the Country', description: 'Help mothers and babies across the country. Volunteer, contribute maternal and baby essentials, connect local support, or offer a welcoming community space.' },
   stories: { path: '/stories', title: 'Research, Safer Sleep & Community Care', description: 'Explore the evidence behind maternal and newborn care in Nigeria, practical guidance on safer sleep and SIDS, and the thinking behind community care.' },
   privacy: { path: '/privacy', title: 'Privacy Policy', description: 'Read how RootedRibbons uses and retains website and enquiry information, works with service providers, and handles privacy rights and requests.' },
 } as const;
@@ -30,7 +30,7 @@ export const siteSchema = {
       slogan: 'Nurturing first steps.',
       logo: { '@type': 'ImageObject', url: absoluteUrl('/brand/rooted-ribbons-green.png') },
       areaServed: { '@type': 'Country', name: 'Nigeria' },
-      knowsAbout: ['Maternal health', 'Newborn care', 'Baby essentials', 'Community support in Nigeria'],
+      knowsAbout: ['Maternal health', 'Newborn care', 'Baby essentials', 'Community support across the country'],
     },
     {
       '@type': 'WebSite', '@id': websiteId, url: site.url,
